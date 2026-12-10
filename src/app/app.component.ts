@@ -1,11 +1,16 @@
-import { Component } from '@angular/core';
-import { CatalogoComponent } from './components/catalogo/catalogo.component';
-import { ContactoComponent } from './components/contacto/contacto.component';
+import { Component, inject, signal } from '@angular/core';
+import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import { CartService } from './services/cart.service';
+import { FavoritesService } from './services/favorites.service';
 
 @Component({
   selector: 'app-root',
-  imports: [CatalogoComponent, ContactoComponent],
+  imports: [RouterLink, RouterLinkActive, RouterOutlet],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
 })
-export class AppComponent {}
+export class AppComponent {
+  readonly cartService = inject(CartService);
+  readonly favoritesService = inject(FavoritesService);
+  readonly menuOpen = signal(false);
+}

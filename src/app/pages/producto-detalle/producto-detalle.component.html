@@ -1,0 +1,57 @@
+@if (product(); as p) {
+  <div class="detalle">
+    <a routerLink="/" class="detalle__back">← Volver a la tienda</a>
+
+    <div class="detalle__layout">
+      <div class="detalle__media">
+        <img class="detalle__img" [src]="image()" [alt]="p.nombre" />
+      </div>
+
+      <div class="detalle__info">
+        <p class="detalle__categoria">{{ p.categoria }}</p>
+        <h1 class="detalle__nombre">{{ p.nombre }}</h1>
+        <p class="detalle__precio">${{ p.precio | number:'1.2-2' }}</p>
+
+        <div class="detalle__block">
+          <div class="detalle__label-row">
+            <span class="detalle__label">Color</span>
+            <span class="detalle__selected">{{ selectedColor()?.nombre }}</span>
+          </div>
+
+          <div class="detalle__colors">
+            @for (color of p.colores; track color.nombre) {
+              <button
+                class="color-opcion"
+                [class.activo]="selectedColor()?.nombre === color.nombre"
+                (click)="selectColor(color)"
+                [attr.aria-label]="color.nombre"
+                [attr.title]="color.nombre"
+                type="button"
+              >
+                <span class="color-swatch" [style.background]="color.hex"></span>
+              </button>
+            }
+          </div>
+        </div>
+
+        <div class="detalle__actions">
+          <button class="btn-cart" (click)="addToCart()">
+            {{ cartService.has(p.id) ? 'Agregado al carrito' : 'Agregar al carrito' }}
+          </button>
+          <button class="btn-fav" (click)="toggleFav()" [class.activo]="favoritesService.isFavorite(p.id)">
+            {{ favoritesService.isFavorite(p.id) ? '♥ En favoritos' : '♡ Guardar en favoritos' }}
+          </button>
+        </div>
+
+        <div class="detalle__note">
+          <p>Selecciona tu color favorito y agrégalo al carrito. Para coordinar disponibilidad y entrega, contáctanos por WhatsApp o Instagram.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+} @else {
+  <div class="detalle detalle--empty">
+    <p>Producto no encontrado.</p>
+    <a routerLink="/" class="detalle__back">Volver a la tienda</a>
+  </div>
+}

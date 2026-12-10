@@ -1,0 +1,222 @@
+.carrito {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 3rem;
+
+  &__title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: #7A3E86;
+    font-weight: 500;
+    margin-bottom: 2.5rem;
+  }
+
+  &__empty {
+    text-align: center;
+    padding: 5rem 1rem;
+    color: var(--color-text-light);
+    border-top: 1px solid var(--color-border);
+    p { font-size: 0.95rem; }
+  }
+
+  &__link {
+    display: inline-block;
+    margin-top: 1.25rem;
+    color: #7A3E86;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    border-bottom: 1px solid #7A3E86;
+    padding-bottom: 2px;
+  }
+
+  &__content {
+    display: grid;
+    gap: 2.5rem;
+    align-items: start;
+    @media (min-width: 900px) { grid-template-columns: 1fr 360px; }
+  }
+
+  &__items {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--color-border);
+  }
+
+  &__summary {
+    background: #F3EBF2;
+    border: 1px solid var(--color-border);
+    padding: 1.75rem;
+    @media (min-width: 900px) { position: sticky; top: 100px; }
+
+    h2 {
+      font-size: 0.68rem;
+      color: #7A3E86;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-family: 'Inter', sans-serif;
+    }
+  }
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.6rem 0;
+    font-size: 0.88rem;
+    color: #7a5f80;
+
+    &--total {
+      border-top: 1px solid var(--color-border);
+      margin-top: 0.5rem;
+      padding-top: 1rem;
+      font-size: 1rem;
+      font-weight: 500;
+      color: #7A3E86;
+    }
+  }
+
+  &__checkout {
+    width: 100%;
+    margin-top: 1.5rem;
+    background: #7A3E86;
+    color: #FFFFFF;
+    font-weight: 500;
+    padding: 1rem;
+    border-radius: 0;
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    transition: background 0.2s;
+    &:hover { background: #5f2f69; }
+  }
+
+  &__clear {
+    width: 100%;
+    margin-top: 0.75rem;
+    background: transparent;
+    color: #7a5f80;
+    border: none;
+    font-weight: 500;
+    padding: 0.6rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: color 0.2s;
+    &:hover { color: #7A3E86; }
+  }
+}
+
+.carrito-item {
+  display: grid;
+  grid-template-columns: 96px 1fr auto;
+  grid-template-areas: "img info actions";
+  align-items: start;
+  gap: 1.25rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--color-border);
+
+  @media (max-width: 700px) {
+    grid-template-columns: 84px 1fr;
+    grid-template-areas: "img info" "img actions";
+    gap: 0.75rem 1rem;
+  }
+
+  &__img {
+    grid-area: img;
+    width: 96px;
+    height: 128px;
+    object-fit: cover;
+    background: #EFE7EE;
+    @media (max-width: 700px) { width: 84px; height: 112px; }
+  }
+
+  &__info {
+    grid-area: info;
+    min-width: 0;
+    padding-top: 0.25rem;
+  }
+
+  &__name {
+    font-size: 0.95rem;
+    color: #7A3E86;
+    font-weight: 400;
+    margin-bottom: 0.35rem;
+    font-family: 'Inter', sans-serif;
+  }
+
+  &__variant {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.78rem;
+    color: #7a5f80;
+    margin-bottom: 0.25rem;
+  }
+
+  &__dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 1px solid rgba(74, 42, 82, 0.16);
+    flex-shrink: 0;
+  }
+
+  &__price {
+    font-size: 0.85rem;
+    color: #7a5f80;
+  }
+
+  &__actions {
+    grid-area: actions;
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding-top: 0.25rem;
+    @media (max-width: 700px) { flex-wrap: wrap; gap: 0.75rem 1rem; }
+  }
+
+  &__qty {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--color-border);
+  }
+
+  &__btn {
+    width: 32px;
+    height: 32px;
+    background: transparent;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5f2f69;
+    transition: background 0.2s;
+    &:hover { background: #EADFE8; }
+  }
+
+  &__num {
+    font-size: 0.82rem;
+    min-width: 28px;
+    text-align: center;
+    color: #7A3E86;
+  }
+
+  &__subtotal {
+    font-weight: 500;
+    color: #7A3E86;
+    font-size: 0.9rem;
+    min-width: 72px;
+    text-align: right;
+  }
+
+  &__remove {
+    color: #9a7f9f;
+    font-size: 0.9rem;
+    padding: 0.25rem;
+    transition: color 0.2s;
+    &:hover { color: #7A3E86; }
+  }
+}

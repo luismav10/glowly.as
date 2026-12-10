@@ -1,15 +1,66 @@
-<header>
-  <div class="header-content">
-    <div class="header-text">
-      
-      <h1>Bienvenidos a <span class="glowly">Glowly.as</span></h1>
-      <p>Moda y estilo con luz propia</p>
-    </div>
-    <img class="logo" src="assets/images/logo-glowly-as.jpeg" alt="Glowly.sa Logo" />
+<div class="announcement">Envíos a todo el país · Nueva colección disponible</div>
+
+<header class="navbar">
+  <div class="navbar__inner">
+    <a routerLink="/" class="navbar__brand" aria-label="Glowly.as inicio">
+      <span class="navbar__brand-crop">
+        <img class="navbar__brand-logo" src="assets/icons/glowly-as-new.jpeg" alt="Glowly.as" />
+      </span>
+    </a>
+
+    <button class="navbar__menu" aria-label="Menú" (click)="menuOpen.set(!menuOpen())">
+      <span></span><span></span>
+    </button>
+
+    <nav class="navbar__links" [class.is-open]="menuOpen()">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="menuOpen.set(false)">Inicio</a>
+      <a href="#catalogo" (click)="menuOpen.set(false)">Tienda</a>
+      <a routerLink="/favoritos" routerLinkActive="active" class="navbar__link-with-count" (click)="menuOpen.set(false)">
+        Favoritos
+        @if (favoritesService.favorites().length > 0) {
+          <span class="navbar__count">{{ favoritesService.favorites().length }}</span>
+        }
+      </a>
+      <a routerLink="/carrito" routerLinkActive="active" class="navbar__link-with-count" (click)="menuOpen.set(false)">
+        Carrito
+        @if (cartService.itemCount() > 0) {
+          <span class="navbar__count">{{ cartService.itemCount() }}</span>
+        }
+      </a>
+    </nav>
+
+    <a routerLink="/carrito" class="navbar__cart" aria-label="Carrito">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+        <path d="M6 8V6a6 6 0 1 1 12 0v2"/><path d="M3 8h18l-1 13H4L3 8Z"/>
+      </svg>
+      @if (cartService.itemCount() > 0) {
+        <span class="navbar__cart-count">{{ cartService.itemCount() }}</span>
+      }
+    </a>
   </div>
 </header>
 
 <main>
-  <app-catalogo />
-  <app-contacto />
+  <router-outlet />
 </main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <span class="footer__logo">Glowly.as</span>
+      <p>Moda y estilo con luz propia.</p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__label">Tienda</p>
+      <a routerLink="/">Inicio</a>
+      <a routerLink="/favoritos">Favoritos</a>
+      <a routerLink="/carrito">Carrito</a>
+    </div>
+    <div class="footer__col">
+      <p class="footer__label">Social</p>
+      <a href="https://www.instagram.com/glowly.as" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.tiktok.com/@glowly.as6" target="_blank" rel="noopener noreferrer">TikTok</a>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 Glowly.as. Todos los derechos reservados.</div>
+</footer>

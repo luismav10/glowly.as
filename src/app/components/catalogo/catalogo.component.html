@@ -1,40 +1,76 @@
-<div class="buscador-wrapper">
-  <input
-    type="text"
-    placeholder="Buscar producto..."
-    class="buscador"
-    [ngModel]="searchTerm()"
-    (ngModelChange)="searchTerm.set($event)"
-  />
-  @if (searchTerm()) {
-    <button class="limpiar" (click)="searchTerm.set('')">✕</button>
-  }
-</div>
+<section class="hero">
+  <div class="hero__media">
+    <div class="hero__collage" aria-hidden="true">
+      <img src="assets/images/franelas-compresion/buzo-vinotinto.jpeg" alt="" />
+      <img src="assets/images/vestidos/vestido-deportivo-vino.jpeg" alt="" />
+      <img src="assets/images/enterizos/enterizo-premium-marron.jpeg" alt="" />
+      <img src="assets/images/tops/top-rosado.jpeg" alt="" />
+      <img src="assets/images/leggins/leggins-premium-vinotinto.jpeg" alt="" />
+      <img src="assets/images/sets/set-musera-sport-rosado.jpeg" alt="" />
+    </div>
+    <div class="hero__overlay"></div>
+  </div>
+  <div class="hero__content">
+    <p class="hero__eyebrow">Glowly.as</p>
+    <h1 class="hero__title">
+      <span class="hero__title-line">Bienvenidos a</span>
+      <span class="hero__title-brand">Glowly.as</span>
+    </h1>
+    <p class="hero__text">Tu espacio de moda con luz propia. Descubre piezas pensadas para ti.</p>
+    <a class="hero__btn" href="#catalogo">Ver colección</a>
+  </div>
+</section>
 
-<div class="categorias">
-  <button
-    class="cat-btn"
-    [class.activo]="selectedCategory() === ''"
-    (click)="selectedCategory.set('')"
-  >Todas</button>
-  @for (cat of categories(); track cat) {
-    @if (cat) {
-      <button
-        class="cat-btn"
-        [class.activo]="selectedCategory() === cat"
-        (click)="selectedCategory.set(cat)"
-      >{{ cat }}</button>
+<div class="catalog" id="catalogo">
+  <div class="catalog__header">
+    <p class="catalog__eyebrow">Tienda</p>
+    <h2 class="catalog__title">Nuestros Productos</h2>
+    <p class="catalog__subtitle">Descubre tu estilo con luz propia</p>
+  </div>
+
+  <div class="catalog__toolbar">
+    <div class="buscador-wrapper">
+      <svg class="buscador-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+      </svg>
+      <input
+        type="text"
+        placeholder="Buscar producto..."
+        class="buscador"
+        [ngModel]="searchTerm()"
+        (ngModelChange)="searchTerm.set($event)"
+      />
+      @if (searchTerm()) {
+        <button class="limpiar" (click)="searchTerm.set('')">✕</button>
+      }
+    </div>
+    <p class="catalog__count">{{ filteredProducts().length }} productos</p>
+  </div>
+
+  <div class="categorias">
+    <button
+      class="cat-btn"
+      [class.activo]="selectedCategory() === ''"
+      (click)="selectedCategory.set('')"
+    >Todas</button>
+    @for (cat of categories(); track cat) {
+      @if (cat) {
+        <button
+          class="cat-btn"
+          [class.activo]="selectedCategory() === cat"
+          (click)="selectedCategory.set(cat)"
+        >{{ cat }}</button>
+      }
     }
-  }
-</div>
+  </div>
 
-<h2>Catálogo</h2>
-<div class="productos-grid">
-  @for (product of filteredProducts(); track product.id) {
-    <app-producto [product]="product" />
-  } @empty {
-    <p class="sin-resultados">No se encontraron productos para "{{ searchTerm() }}"</p>
-  }
+  <div class="productos-grid">
+    @for (product of filteredProducts(); track product.id) {
+      <app-producto [product]="product" />
+    } @empty {
+      <p class="sin-resultados">No se encontraron productos para "{{ searchTerm() }}"</p>
+    }
+  </div>
 </div>
 
 

@@ -1,0 +1,51 @@
+<div class="carrito">
+  <h1 class="carrito__title">Carrito de Compras</h1>
+
+  @if (cartService.cartItems().length === 0) {
+    <div class="carrito__empty">
+      <p>Tu carrito está vacío.</p>
+      <a routerLink="/" class="carrito__link">Ver productos</a>
+    </div>
+  } @else {
+    <div class="carrito__content">
+      <div class="carrito__items">
+        @for (item of cartService.cartItems(); track item.id + '-' + item.colorNombre) {
+          <div class="carrito-item" @fadeIn>
+            <img [src]="item.imagen" [alt]="item.nombre" class="carrito-item__img" />
+            <div class="carrito-item__info">
+              <h3 class="carrito-item__name">{{ item.nombre }}</h3>
+              <p class="carrito-item__variant">
+                <span class="carrito-item__dot" [style.background]="item.colorHex"></span>
+                {{ item.colorNombre }}
+              </p>
+              <p class="carrito-item__price">${{ item.precio | number:'1.2-2' }}</p>
+            </div>
+            <div class="carrito-item__actions">
+              <div class="carrito-item__qty">
+                <button class="carrito-item__btn" (click)="decrease(item)">−</button>
+                <span class="carrito-item__num">{{ item.cantidad }}</span>
+                <button class="carrito-item__btn" (click)="increase(item)">+</button>
+              </div>
+              <p class="carrito-item__subtotal">${{ item.precio * item.cantidad | number:'1.2-2' }}</p>
+              <button class="carrito-item__remove" (click)="remove(item)">✕</button>
+            </div>
+          </div>
+        }
+      </div>
+
+      <div class="carrito__summary">
+        <h2>Resumen</h2>
+        <div class="carrito__row">
+          <span>Productos</span>
+          <span>{{ cartService.itemCount() }}</span>
+        </div>
+        <div class="carrito__row carrito__row--total">
+          <span>Total</span>
+          <span>${{ cartService.total() | number:'1.2-2' }}</span>
+        </div>
+        <button class="carrito__checkout" (click)="confirmarCompra()">Proceder al pago</button>
+        <button class="carrito__clear" (click)="vaciar()">Vaciar carrito</button>
+      </div>
+    </div>
+  }
+</div>

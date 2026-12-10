@@ -8,268 +8,325 @@ import { Invoice } from '../models/invoice';
 export class FacturaService {
   private productos: Product[] = [
     {
-      id: 1, nombre: 'Franela de Compresión', precio: 9, categoria: 'Franelas de Compresión', icono: '🧥',
-      imagen: 'assets/images/buzo-blanco.jpeg',
+      id: 39, nombre: 'Set Tela Fría Musera Sport', precio: 24, categoria: 'Sets', icono: '👕',
+      imagen: 'assets/images/sets/set-tela-fria-musera-sport-negro-blanco.jpeg',
       colores: [
-        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/buzo-blanco.jpeg' },
-        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/buzo-gris.jpeg' },
-        { nombre: 'Gris Claro', hex: '#bdbdbd', imagen: 'assets/images/buzo-gris-claro.jpeg' },
-        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/buzo-vinotinto.jpeg' },
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/buzo-negro.jpeg' },
-        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/buzo-azul-marino.jpeg' },
-      ],
-    },
-    {
-      id: 2, nombre: 'Top Premium', precio: 9, categoria: 'Tops', icono: '👚',
-      imagen: 'assets/images/top-gris.jpeg',
-      colores: [
-        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/top-blanco.jpeg' },
-        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/top-gris.jpeg' },
-        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/top-vinotinto.jpeg' },
-        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/top-rosado.jpeg' },
+        { nombre: 'Negro/Blanco', hex: '#2f2f2f', imagen: 'assets/images/sets/set-tela-fria-musera-sport-negro-blanco.jpeg' },
+        { nombre: 'Azul Marino/Celeste', hex: '#1a237e', imagen: 'assets/images/sets/set-tela-fria-musera-sport-azul-marino-celeste.jpeg' },
+        { nombre: 'Vinotinto/Rosado', hex: '#880e4f', imagen: 'assets/images/sets/set-tela-fria-musera-sport-vinotinto-rosado.jpeg' },
+        { nombre: 'Marrón/Crema', hex: '#6d4c41', imagen: 'assets/images/sets/set-tela-fria-musera-sport-marron-crema.jpeg' },
       ],
     },
     {
       id: 3, nombre: 'Set Musera Sport', precio: 20, categoria: 'Sets', icono: '👕',
-      imagen: 'assets/images/set-musera-sport-negro.jpeg',
+      imagen: 'assets/images/sets/set-muser-sport-negro.jpeg',
       colores: [
-        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/set-musera-sport-negro.jpeg' },
-        { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/set-musera-sport-crema.jpeg' },
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/set-musera-sport-negr.jpeg' },
-        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/set-musera-sport-rosado.jpeg' },
-        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/set-musera-sport-marron.jpeg' },
-        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/set-musera-sport-morado.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/sets/set-muser-sport-negro.jpeg' },
+        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/sets/set-musera-sport-vinotinto.jpeg' },
+        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/sets/set-musera-sport-rosado.jpeg' },
+        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/sets/set-musera-sport-marron.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-musera-sport-morado.jpeg' },
+        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/sets/set-musera-sport-azul-marino.jpeg' },
+        { nombre: 'Rojo', hex: '#bd1111', imagen: 'assets/images/sets/set-musera-sport-rojo.jpeg' },
+        { nombre: 'Crema', hex: '#efe2c6', imagen: 'assets/images/sets/set-musera-sport-crema.jpeg' },
       ],
     },
     {
-      id: 4, nombre: 'Blusa de Tiros', precio: 11, categoria: 'Tops', icono: '👚',
-      imagen: 'assets/images/top-sencillo.jpeg',
+      id: 17, nombre: 'Enterizo Bota Ancha', precio: 26, categoria: 'Enterizos', icono: '👗',
+      imagen: 'assets/images/enterizos/enterizo-bota-ancha-negro.jpeg',
       colores: [
-        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/top-simple-blanco.jpeg' },
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/top-simple-negro.jpeg' },
-        { nombre: 'Rojo', hex: '#bd1111', imagen: 'assets/images/top-simple-rojo.jpeg' },
-        { nombre: 'Azul', hex: '#0a3055', imagen: 'assets/images/top-simple-azul.jpeg' },
-        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/top-simple-morado.jpeg' },
-        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/top-simple-rosado.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizos/enterizo-bota-ancha-negro.jpeg' },
+        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/enterizos/enterizo-bota-ancha-rosado.jpeg' },
       ],
     },
     {
-      id: 6, nombre: 'Top Animal Print', precio: 9, categoria: 'Tops', icono: '👚',
-      imagen: 'assets/images/top-animal-print-gris.jpeg',
+      id: 14, nombre: 'Enterizo Musera Sport', precio: 22, categoria: 'Enterizos', icono: '👗',
+      imagen: 'assets/images/enterizos/enterizo-musera-negro.jpeg',
       colores: [
-        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/top-animal-print-gris.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizos/enterizo-musera-negro.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/enterizos/enterizo-musera-morado.jpeg' },
+      ],
+    },
+    {
+      id: 35, nombre: 'Set Musera Sport Corto', precio: 20, categoria: 'Sets', icono: '👕',
+      imagen: 'assets/images/sets/set-musera-sport-negro-corto.jpeg',
+      colores: [
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/sets/set-musera-sport-negro-corto.jpeg' },
+      ],
+    },
+    {
+      id: 16, nombre: 'Enterizo Básico', precio: 20, categoria: 'Enterizos', icono: '👗',
+      imagen: 'assets/images/enterizos/enterizo-basico.jpeg',
+      colores: [
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizos/enterizo-basico.jpeg' },
+        { nombre: 'Azul', hex: '#0a3055', imagen: 'assets/images/enterizos/enterizo-basico-azul.jpeg' },
+        { nombre: 'Vino', hex: '#880e4f', imagen: 'assets/images/enterizos/enterizo-basico-vino.jpeg' },
+      ],
+    },
+    {
+      id: 40, nombre: 'Enterizo Tela Fría', precio: 26, categoria: 'Enterizos', icono: '👗',
+      imagen: 'assets/images/enterizos/enterizo-tela-fria-negro.jpeg',
+      colores: [
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizos/enterizo-tela-fria-negro.jpeg' },
+        { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/enterizos/enterizo-tela-fria-azul-electrico.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/enterizos/enterizo-tela-fria-morado.jpeg' },
+        { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/enterizos/enterizo-tela-fria-rojo.jpeg' },
+        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/enterizos/enterizo-tela-fria-vinotinto.jpeg' },
+      ],
+    },
+
+
+    {
+      id: 38, nombre: 'Buzo Musera Sport', precio: 13, categoria: 'Buzos', icono: '🧥',
+      imagen: 'assets/images/buzos/buzo-musera-sport-negro.jpeg',
+      colores: [
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/buzos/buzo-musera-sport-negro.jpeg' },
+        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/buzos/buzo-musera-sport-azul-marino.jpeg' },
+        { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/buzos/buzo-musera-sport-celeste.jpeg' },
+        { nombre: 'Crema', hex: '#efe2c6', imagen: 'assets/images/buzos/buzo-musera-sport-crema.jpeg' },
+        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/buzos/buzo-musera-sport-vinotinto.jpeg' },
+      ],
+    },
+    {
+      id: 41, nombre: 'Set DFYNE', precio: 21, categoria: 'Sets', icono: '👕',
+      imagen: 'assets/images/sets/set-dupe-dfyne-rosado.jpeg',
+      colores: [
+        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/sets/set-dupe-dfyne-rosado.jpeg' },
+        { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-dupe-dfyne-azul-electrico.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-dupe-dfyne-morado.jpeg' },
+        { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/sets/set-dupe-dfyne-rojo.jpeg' },
+        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/sets/set-dupe-dfyne-gris.jpeg' },
+        { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/sets/set-dupe-dfyne-amarillo.jpeg' },
+      ],
+    },
+    {
+      id: 42, nombre: 'Set DFYNE Corte Redondo', precio: 21, categoria: 'Sets', icono: '👕',
+      imagen: 'assets/images/sets/set-dupe-dfyne-redondo-negro.jpeg',
+      colores: [
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-negro.jpeg' },
+        { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-azul-electrico.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-morado.jpeg' },
+        { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-rojo.jpeg' },
+        { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/sets/set-dupe-dfyne-celeste-redondo.jpeg' },
+        { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/sets/set-dupe-dfyne-amarillo-redondo.jpeg' },
+      ],
+    },
+    {
+      id: 43, nombre: 'Set de Leggins', precio: 29, categoria: 'Sets', icono: '👕',
+      imagen: 'assets/images/sets/set-leggins-negro.jpeg',
+      colores: [
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/sets/set-leggins-negro.jpeg' },
+        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/sets/set-leggins-rosado.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-leggins-morado.jpeg' },
+        { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/sets/set-leggins-amarillo.jpeg' },
+      ],
+    },
+
+
+
+    {
+      id: 1, nombre: 'Franela de Compresión', precio: 9, categoria: 'Franelas de Compresión', icono: '🧥',
+      imagen: 'assets/images/franelas-compresion/buzo-blanco.jpeg',
+      colores: [
+        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/franelas-compresion/buzo-blanco.jpeg' },
+        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/franelas-compresion/buzo-gris.jpeg' },
+        { nombre: 'Gris Claro', hex: '#bdbdbd', imagen: 'assets/images/franelas-compresion/buzo-gris-claro.jpeg' },
+        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/franelas-compresion/buzo-vinotinto.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/franelas-compresion/buzo-negro.jpeg' },
+        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/franelas-compresion/buzo-azul-marino.jpeg' },
+      ],
+    },
+    {
+      id: 2, nombre: 'Top Premium', precio: 9, categoria: 'Tops', icono: '👚',
+      imagen: 'assets/images/tops/top-gris.jpeg',
+      colores: [
+        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/tops/top-blanco.jpeg' },
+        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/tops/top-gris.jpeg' },
+        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/tops/top-vinotinto.jpeg' },
+        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/tops/top-rosado.jpeg' },
       ],
     },
 
     {
       id: 7, nombre: 'Pants Deportivos', precio: 17, categoria: 'Pants', icono: '🩱',
-      imagen: 'assets/images/leggins-negro.jpeg',
+      imagen: 'assets/images/leggins/leggins-negro.jpeg',
       colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/leggins-negro.jpeg' },
-        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/leggins-gris.jpeg' },
-        { nombre: 'Azul', hex: '#083766', imagen: 'assets/images/leggins-azul.jpeg' },
-        { nombre: 'Vino', hex: '#880e4f', imagen: 'assets/images/leggins-vino.jpeg' },
-      ],
-    },
-    {
-      id: 8, nombre: 'Short Sencillo', precio: 8, categoria: 'Shorts', icono: '🩳',
-      imagen: 'assets/images/short-sencillo-negro.jpeg',
-      colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/short-sencillo-negro.jpeg' },
-        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/short-sencillo-marron.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/leggins/leggins-negro.jpeg' },
+        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/leggins/leggins-gris.jpeg' },
+        { nombre: 'Azul', hex: '#083766', imagen: 'assets/images/leggins/leggins-azul.jpeg' },
+        { nombre: 'Vino', hex: '#880e4f', imagen: 'assets/images/leggins/leggins-vino.jpeg' },
       ],
     },
 
     {
       id: 5, nombre: 'Short Premium', precio: 11, categoria: 'Shorts', icono: '🩳',
-      imagen: 'assets/images/short-premium-azul.jpeg',
+      imagen: 'assets/images/shorts/short-premium-azul.jpeg',
       colores: [
-        { nombre: 'Azul', hex: '#0a3055', imagen: 'assets/images/short-premium-azul.jpeg' },
-        { nombre: 'Turquesa', hex: '#2fb3f0', imagen: 'assets/images/short-premium-celeste.jpeg' },
-        { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/short-premiun-celeste.jpeg' },
-        { nombre: 'Lila', hex: '#ce93d8', imagen: 'assets/images/short-premium-lila.png' },
-        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/short-premium-rosado.jpeg' },
-        { nombre: 'Negro', hex: '#000000', imagen: 'assets/images/short-premium-negro.jpeg' },
-        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/short-premiun-morado.jpeg' },
-        { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/short-premiun-rojo.jpeg' },
+        { nombre: 'Azul', hex: '#0a3055', imagen: 'assets/images/shorts/short-premium-azul.jpeg' },
+        { nombre: 'Turquesa', hex: '#2fb3f0', imagen: 'assets/images/shorts/short-premium-celeste.jpeg' },
+        { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/shorts/short-premiun-celeste.jpeg' },
+        { nombre: 'Lila', hex: '#ce93d8', imagen: 'assets/images/shorts/short-premium-lila.png' },
+        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/shorts/short-premium-rosado.jpeg' },
+        { nombre: 'Negro', hex: '#000000', imagen: 'assets/images/shorts/short-premium-negro.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/shorts/short-premiun-morado.jpeg' },
+        { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/shorts/short-premiun-rojo.jpeg' },
       ],
     },
     {
       id: 12, nombre: 'Leggins', precio: 12, categoria: 'Leggins', icono: '🩱',
-      imagen: 'assets/images/leggins-marron.jpeg',
+      imagen: 'assets/images/leggins/leggins-marron.jpeg',
       colores: [
-        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/leggins-marron.jpeg' },
+        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/leggins/leggins-marron.jpeg' },
       ],
     },
     {
-      id: 11, nombre: 'Enterizo Bota Campana', precio: 15, categoria: 'Enterizos', icono: '👗',
-      imagen: 'assets/images/enterizo-bota-campana.jpeg',
+      id: 11, nombre: 'Enterizo Bota Campana', precio: 13, categoria: 'Enterizos', icono: '👗',
+      imagen: 'assets/images/enterizos/enterizo-bota-campana-negro.jpeg',
       colores: [
-        { nombre: 'Azul', hex: '#093d70', imagen: 'assets/images/enterizo-bota-campana-azul-marino.jpeg' },
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizo-bota-campana-negro.jpeg' },
-      ],
-    },
-    {
-      id: 13, nombre: 'Enterizo Corto', precio: 12, categoria: 'Enterizos', icono: '👗',
-      imagen: 'assets/images/enterizo-negro.jpeg',
-      colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizo-negro.jpeg' },
-      ],
-    },
-    {
-      id: 14, nombre: 'Enterizo Musera Sport', precio: 22, categoria: 'Enterizos', icono: '👗',
-      imagen: 'assets/images/enterizo-musera-negro.jpeg',
-      colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizo-musera-negro.jpeg' },
-        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/enterizo-musera-morado.jpeg' },
+        { nombre: 'Azul', hex: '#093d70', imagen: 'assets/images/enterizos/enterizo-bota-campana-azul-marino.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizos/enterizo-bota-campana-negro.jpeg' },
       ],
     },
     {
       id: 15, nombre: 'Falda Short Running', precio: 12, categoria: 'Shorts', icono: '🩳',
-      imagen: 'assets/images/short-running-negro.jpeg',
+      imagen: 'assets/images/shorts/short-running-negro.jpeg',
       colores: [
-        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/short-running-blanco.jpeg' },
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/short-running-negro.jpeg' },
-        { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/short-running-celeste.jpeg' },
-        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/short-running-rosado.jpeg' },
-      ],
-    },
-    {
-      id: 16, nombre: 'Enterizo Básico', precio: 20, categoria: 'Enterizos', icono: '👗',
-      imagen: 'assets/images/enterizo-basico.jpeg',
-      colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizo-basico.jpeg' },
-        { nombre: 'Azul', hex: '#0a3055', imagen: 'assets/images/enterizo-basico-azul.jpeg' },
-        { nombre: 'Vino', hex: '#880e4f', imagen: 'assets/images/enterizo-basico-vino.jpeg' },
-      ],
-    },
-    {
-      id: 17, nombre: 'Enterizo Bota Ancha', precio: 26, categoria: 'Enterizos', icono: '👗',
-      imagen: 'assets/images/enterizo-bota-ancha-negro.jpeg',
-      colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizo-bota-ancha-negro.jpeg' },
-        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/enterizo-bota-ancha-rosado.jpeg' },
+        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/shorts/short-running-blanco.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/shorts/short-running-negro.jpeg' },
+        { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/shorts/short-running-celeste.jpeg' },
+        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/shorts/short-running-rosado.jpeg' },
       ],
     },
     {
       id: 18, nombre: 'Set Animal Print', precio: 19, categoria: 'Sets', icono: '👕',
-      imagen: 'assets/images/set-animal-print.jpeg',
+      imagen: 'assets/images/sets/set-animal-print.jpeg',
       colores: [
-        { nombre: 'Animal Print', hex: '#7a5c44', imagen: 'assets/images/set-animal-print.jpeg' },
+        { nombre: 'Animal Print', hex: '#7a5c44', imagen: 'assets/images/sets/set-animal-print.jpeg' },
       ],
     },
     {
       id: 20, nombre: 'Medias Básicas', precio: 1.5, categoria: 'Medias', icono: '🧦',
-      imagen: 'assets/images/medias-basicas.jpeg',
+      imagen: 'assets/images/medias/medias-basicas.jpeg',
       colores: [
-        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/medias-basicas.jpeg' },
+        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/medias/medias-basicas.jpeg' },
       ],
     },
 
     {
       id: 22, nombre: 'Set Básico', precio: 22, categoria: 'Sets', icono: '👕',
-      imagen: 'assets/images/set-basico-negro.jpeg',
+      imagen: 'assets/images/sets/set-basico-negro.jpeg',
       colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/set-basico-negro.jpeg' },
-        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/set-basico-blanco.jpeg' },
-        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/set-basico-morado.jpeg' },
-        { nombre: 'Azul', hex: '#0a3055', imagen: 'assets/images/set-basico-azul.jpeg' },
-        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/set-basico-rosado.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/sets/set-basico-negro.jpeg' },
+        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/sets/set-basico-blanco.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-basico-morado.jpeg' },
+        { nombre: 'Azul', hex: '#0a3055', imagen: 'assets/images/sets/set-basico-azul.jpeg' },
+        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/sets/set-basico-rosado.jpeg' },
       ],
     },
 
     {
+<<<<<<< HEAD
       id: 32, nombre: 'Vestido Deportivo', precio: 20, categoria: 'Vestidos', icono: '👗',
       imagen: 'assets/images/vestido-deportivo-vino.jpeg',
+=======
+      id: 32, nombre: 'Vestido Deportivo', precio: 16, categoria: 'Vestidos', icono: '👗',
+      imagen: 'assets/images/vestidos/vestido-deportivo-vino.jpeg',
+>>>>>>> 55db1e9 (new design)
       colores: [
-        { nombre: 'Vino', hex: '#880e4f', imagen: 'assets/images/vestido-deportivo-vino.jpeg' },
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/vestido-deportivo-negro.jpeg' },
-        { nombre: 'Azul', hex: '#0a3055', imagen: 'assets/images/vestido-deportivo-azul.jpeg' },
+        { nombre: 'Vino', hex: '#880e4f', imagen: 'assets/images/vestidos/vestido-deportivo-vino.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/vestidos/vestido-deportivo-negro.jpeg' },
+        { nombre: 'Azul', hex: '#0a3055', imagen: 'assets/images/vestidos/vestido-deportivo-azul.jpeg' },
       ],
     },
     {
       id: 24, nombre: 'Enterizo Gym', precio: 16, categoria: 'Enterizos', icono: '👗',
-      imagen: 'assets/images/enterizo-gym-azul.jpg',
+      imagen: 'assets/images/enterizos/enterizo-gym-azul.jpg',
       colores: [
-        { nombre: 'Azul', hex: '#0a3055', imagen: 'assets/images/enterizo-gym-azul.jpg' },
-        { nombre: 'Verde', hex: '#2e7d32', imagen: 'assets/images/enterizo-gym-verde.jpg' },
+        { nombre: 'Azul', hex: '#0a3055', imagen: 'assets/images/enterizos/enterizo-gym-azul.jpg' },
+        { nombre: 'Verde', hex: '#2e7d32', imagen: 'assets/images/enterizos/enterizo-gym-verde.jpg' },
       ],
     },
     {
       id: 25, nombre: 'Leggins Premium', precio: 18, categoria: 'Leggins', icono: '🩱',
-      imagen: 'assets/images/leggins-premium-negro.jpeg',
+      imagen: 'assets/images/leggins/leggins-premium-negro.jpeg',
       colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/leggins-premium-negro.jpeg' },
-        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/leggins-premium-gris.jpeg' },
-        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/leggins-premium-marron.jpeg' },
-        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/leggins-premium-vinotinto.jpeg' },
-        { nombre: 'Azul', hex: '#0a3055', imagen: 'assets/images/leggins-premium-azul.jpeg' },
-        { nombre: 'Rojo', hex: '#bd1111', imagen: 'assets/images/leggins-premium-rojo.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/leggins/leggins-premium-negro.jpeg' },
+        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/leggins/leggins-premium-gris.jpeg' },
+        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/leggins/leggins-premium-marron.jpeg' },
+        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/leggins/leggins-premium-vinotinto.jpeg' },
+        { nombre: 'Azul', hex: '#0a3055', imagen: 'assets/images/leggins/leggins-premium-azul.jpeg' },
+        { nombre: 'Rojo', hex: '#bd1111', imagen: 'assets/images/leggins/leggins-premium-rojo.jpeg' },
       ],
     },
     {
       id: 26, nombre: 'Chaqueta Deportiva Manga Larga', precio: 14, categoria: 'Chaquetas', icono: '🧥',
-      imagen: 'assets/images/chaqueta-deportiva-larga-negra.jpeg',
+      imagen: 'assets/images/chaquetas/chaqueta-deportiva-larga-blanca.jpeg',
       colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/chaqueta-deportiva-larga-negra.jpeg' },
-        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/chaqueta-deportiva-larga-gris.jpeg' },
-        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/chaqueta-deportiva-larga-blanca.jpeg' },
-        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/chaqueta-deportiva-larga-deportiva-marron.jpeg' },
-        { nombre: 'Rosada', hex: '#f48fb1', imagen: 'assets/images/chaqueta-deportiva-larga-rosada.jpeg' },
+        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/chaquetas/chaqueta-deportiva-larga-blanca.jpeg' },
+        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/chaquetas/chaqueta-deportiva-larga-deportiva-marron.jpeg' },
       ],
     },
     {
       id: 28, nombre: 'Leggins Musera Sport', precio: 16, categoria: 'Leggins', icono: '🩱',
-      imagen: 'assets/images/leggins-musera-sport-negro.jpeg',
+      imagen: 'assets/images/leggins/leggins-musera-sport-negro.jpeg',
       colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/leggins-musera-sport-negro.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/leggins/leggins-musera-sport-negro.jpeg' },
       ],
     },
     {
+<<<<<<< HEAD
       id: 29, nombre: 'Enterizo', precio: 19, categoria: 'Enterizos', icono: '👗',
       imagen: 'assets/images/enterizo-premium-negro.jpeg',
+=======
+      id: 29, nombre: 'Enterizo Premium', precio: 19, categoria: 'Enterizos', icono: '👗',
+      imagen: 'assets/images/enterizos/enterizo-premium-negro.jpeg',
+>>>>>>> 55db1e9 (new design)
       colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizo-premium-negro.jpeg' },
-        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/enterizo-premium-marron.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizos/enterizo-premium-negro.jpeg' },
+        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/enterizos/enterizo-premium-marron.jpeg' },
       ],
     },
     {
-      id: 30, nombre: 'Manga Larga Tipo Compresión', precio: 14, categoria: 'Franelas de Compresión', icono: '🧥',
-      imagen: 'assets/images/manga-larga-tipo-comprension-blanca.jpeg',
+      id: 36, nombre: 'Blusa Corte Cuadrado', precio: 11, categoria: 'Blusas', icono: '👚',
+      imagen: 'assets/images/blusas/blusa-cuadrado-blanco.jpeg',
       colores: [
-        { nombre: 'Blanca', hex: '#f5f5f5', imagen: 'assets/images/manga-larga-tipo-comprension-blanca.jpeg' },
-        { nombre: 'Gris Oscuro', hex: '#616161', imagen: 'assets/images/manga-larga-tipo-comprension-gris-oscuro.jpeg' },
-        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/manga-larga-tipo-compresion-marron.jpeg' },
+        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/blusas/blusa-cuadrado-blanco.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/blusas/blusa-cuadrado-negro.jpeg' },
+        { nombre: 'Azul', hex: '#0B5ED7', imagen: 'assets/images/blusas/blusa-cuadrado-azul.jpeg' },
+        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/blusas/blusa-cuadrado-azul-marino.jpeg' },
+        { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/blusas/blusa-cuadrado-amarillo.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/blusas/blusa-cuadrado-morado.jpeg' },
+        { nombre: 'Rojo', hex: '#bd1111', imagen: 'assets/images/blusas/blusa-cuadrado-rojo.jpeg' },
       ],
     },
     {
-      id: 31, nombre: 'Leggins Fitness', precio: 12, categoria: 'Leggins', icono: '🩱',
-      imagen: 'assets/images/leggins-fitness-negro.jpeg',
+      id: 37, nombre: 'Blusa de Tiros', precio: 11, categoria: 'Blusas', icono: '👚',
+      imagen: 'assets/images/blusas/blusa-tiros-blanco.jpeg',
       colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/leggins-fitness-negro.jpeg' },
-        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/leggins-fitness-vinotinto.jpeg' },
+        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/blusas/blusa-tiros-blanco.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/blusas/blusa-tiros-negro.jpeg' },
+        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/blusas/blusa-tiros-gris.jpeg' },
+        { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/blusas/blusa-tiros-celeste.jpeg' },
+        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/blusas/blusa-tiros-azul-marino.jpeg' },
+        { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/blusas/blusa-tiros-amarilo.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/blusas/blusa-tiros-morado.jpeg' },
+        { nombre: 'Rojo', hex: '#bd1111', imagen: 'assets/images/blusas/blusa-tiros-rojo.jpeg' },
+        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/blusas/blusa-tiros-rosado.jpeg' },
       ],
     },
     {
       id: 33, nombre: 'Top Deportivo', precio: 12, categoria: 'Tops', icono: '👚',
-      imagen: 'assets/images/top-deportivo-blanco.jpeg',
+      imagen: 'assets/images/tops/top-blanco.jpeg',
       colores: [
-        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/top-deportivo-blanco.jpeg' },
-        { nombre: 'Azul Oscuro', hex: '#1b2f40', imagen: 'assets/images/top-deportivo-azul-oscuro.jpeg' },
+        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/tops/top-blanco.jpeg' },
+        { nombre: 'Azul Oscuro', hex: '#1b2f40', imagen: 'assets/images/tops/top-gris.jpeg' },
       ],
     },
     {
       id: 34, nombre: 'Leggins Premium Bota Campana', precio: 22, categoria: 'Leggins', icono: '🩱',
-      imagen: 'assets/images/leggins-premiun-bota-campana-azul.jpeg',
+      imagen: 'assets/images/leggins/leggins-premiun-bota-campana-azul.jpeg',
       colores: [
-        { nombre: 'Azul Oscuro', hex: '#27314d', imagen: 'assets/images/leggins-premiun-bota-campana-azul.jpeg' },
-      ],
-    },
-    {
-      id: 35, nombre: 'Set Musera Sport Corto', precio: 20, categoria: 'Sets', icono: '👕',
-      imagen: 'assets/images/set-musera-sport-negro-corto.jpeg',
-      colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/set-musera-sport-negro-corto.jpeg' },
+        { nombre: 'Azul Oscuro', hex: '#27314d', imagen: 'assets/images/leggins/leggins-premiun-bota-campana-azul.jpeg' },
       ],
     },
   ];
@@ -283,12 +340,13 @@ export class FacturaService {
 
   agregarAlCarrito(product: Product): void {
     const current = this.carritoSubject.value;
-    const existente = current.find(c => c.id === product.id);
+    const color = product.colores[0];
+    const existente = current.find(c => c.id === product.id && c.colorNombre === color?.nombre);
     if (existente) {
       existente.cantidad++;
       this.carritoSubject.next([...current]);
     } else {
-      this.carritoSubject.next([...current, { ...product, cantidad: 1 }]);
+      this.carritoSubject.next([...current, { ...product, cantidad: 1, colorNombre: color?.nombre ?? 'Único', colorHex: color?.hex ?? '#999', imagen: color?.imagen ?? product.imagen }]);
     }
     this.notifSubject.next({ msg: `${product.nombre} añadido al carrito`, tipo: 'exito' });
   }

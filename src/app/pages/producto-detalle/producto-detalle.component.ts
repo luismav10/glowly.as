@@ -1,0 +1,68 @@
+import { Component, computed, effect, inject, signal } from '@angular/core';
+import { ActivatedRoute, RouterLink } from '@angular/router';
+import { DecimalPipe } from '@angular/common';
+import { toSignal } from '@angular/core/rxjs-interop';
+import { map } from 'rxjs';
+import { FacturaService } from '../../services/factura.service';
+import { CartService } from '../../services/cart.service';
+import { FavoritesService } from '../../services/favorites.service';
+import { ColorVariant, Product } from '../../models/product';
+
+@Component({
+  selector: 'app-producto-detalle',
+  imports: [DecimalPipe, RouterLink],
+  templateUrl: './producto-detalle.component.html',
+  styleUrl: './producto-detalle.component.scss',
+})
+export class ProductoDetalleComponent {
+  private route = inject(ActivatedRoute);
+  private facturaService = inject(FacturaService);
+  readonly cartService = inject(CartService);
+  readonly favoritesService = inject(FavoritesService);
+
+  private id = toSignal(this.route.paramMap.pipe(map(p => Number(p.get('id')))), { initialValue: 0 });
+  private products = toSignal(this.facturaService.productos$, { initialValue: [] as Product[] });
+
+  readonly product = computed(() => this.products().find(p => p.id === this.id()) ?? null);
+  readonly selectedColor = signal<ColorVariant | null>(null);
+  private lastProductId: number | null = null;
+
+  constructor() {
+    effect(() => {
+      const p = this.product();
+      if (!p) {
+        this.selectedColor.set(null);
+        this.lastProductId = null;
+        return;
+      }
+      if (this.lastProductId !== p.id) {
+        this.lastProductId = p.id;
+        this.selectedColor.set(p.colores[0] ?? null);
+      }
+    });
+  }
+
+  image(): string {
+    const p = this.product();
+    const c = this.selectedColor();
+    return c?.imagen || p?.imagen || '';
+  }
+
+  selectColor(c: ColorVariant) {
+    this.selectedColor.set(c);
+  }
+
+  addToCart() {
+    const p = this.product();
+    const c = this.selectedColor();
+    if (!p || !c) return;
+    this.cartService.add(p, c);
+  }
+
+  toggleFav() {
+    const p = this.product();
+    const c = this.selectedColor();
+    if (!p || !c) return;
+    this.favoritesService.toggle({ ...p, imagen: c.imagen });
+  }
+}

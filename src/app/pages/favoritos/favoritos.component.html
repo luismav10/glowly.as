@@ -1,0 +1,18 @@
+<div class="favoritos">
+  <h1 class="favoritos__title">Mis Favoritos</h1>
+
+  @if (favoritesService.favorites().length === 0) {
+    <div class="favoritos__empty">
+      <p>No tienes productos favoritos aún.</p>
+      <a routerLink="/" class="favoritos__link">Explorar catálogo</a>
+    </div>
+  } @else {
+    <div class="favoritos__grid">
+      @for (product of favoritesService.favorites(); track product.id) {
+        <div @flyIn>
+          <app-producto [product]="product" />
+        </div>
+      }
+    </div>
+  }
+</div>

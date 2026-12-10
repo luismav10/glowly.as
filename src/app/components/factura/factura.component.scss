@@ -1,159 +1,152 @@
 h2 {
-  color: #4a2c5e;
+  color: var(--color-secondary);
   text-align: center;
-  margin-bottom: 20px;
-  font-size: 1.6em;
-  border-bottom: 2px solid rgba(156, 76, 181, 0.2);
-  padding-bottom: 10px;
+  margin-bottom: 1.25rem;
+  font-size: 2rem;
+  font-weight: 400;
+  border-bottom: 1.5px solid var(--color-border);
+  padding-bottom: 0.75rem;
 }
 
 .section-title {
-  color: #4a2c5e;
-  margin: 15px 0 8px;
-  font-size: 1.1em;
+  color: var(--color-secondary);
+  margin: 1rem 0 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 500;
 }
 
 input, select {
   width: 100%;
-  padding: 10px 14px;
-  margin: 6px 0 14px;
-  background: rgba(255, 255, 255, 0.25);
-  border: 1px solid rgba(206, 147, 216, 0.3);
-  border-radius: 10px;
-  color: #4a2c5e;
-  font-size: 0.95em;
-  transition: 0.3s;
+  padding: 0.75rem 1rem;
+  margin: 0.35rem 0 0.9rem;
+  background: var(--color-white);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
 
   &:focus {
     outline: none;
-    border-color: #ce93d8;
-    box-shadow: 0 0 12px rgba(206, 147, 216, 0.3);
+    border-color: var(--color-primary);
   }
 
-  &::placeholder { color: #4a2c5e; }
+  &::placeholder { color: var(--color-text-light); }
 }
 
-select option { background: #f3e8ff; color: #4a2c5e; }
+select option { background: var(--color-white); color: var(--color-text); }
 
 label {
-  color: #4a2c5e;
-  font-size: 0.9em;
-  font-weight: 600;
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+  font-weight: 500;
 }
 
 .tabla-carrito {
   width: 100%;
   border-collapse: collapse;
-  margin: 10px 0;
-  font-size: 0.9em;
+  margin: 0.6rem 0;
+  font-size: 0.9rem;
 
   th {
-    background: rgba(206, 147, 216, 0.2);
-    padding: 10px 8px;
+    background: var(--color-bg);
+    padding: 0.6rem 0.5rem;
     text-align: left;
-    color: #4a2c5e;
-    font-weight: 600;
+    color: var(--color-secondary);
+    font-weight: 500;
   }
 
   td {
-    padding: 8px;
-    border-bottom: 1px solid rgba(206, 147, 216, 0.15);
-    color: #4a2c5e;
+    padding: 0.5rem;
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-text-light);
   }
 }
 
 .cant-input {
   width: 45px;
   padding: 3px;
-  background: rgba(255, 255, 255, 0.3);
-  border: 1px solid rgba(206, 147, 216, 0.3);
-  border-radius: 6px;
-  color: #4a2c5e;
+  background: var(--color-white);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
   text-align: center;
 }
 
 .btn-eliminar {
-  background: rgba(239, 83, 80, 0.15);
+  background: rgba(122, 62, 134, 0.1);
   border: none;
-  color: #e53935;
+  color: var(--color-primary);
   cursor: pointer;
   padding: 4px 10px;
-  border-radius: 6px;
-  font-weight: bold;
-  transition: 0.3s;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  transition: background 0.2s;
 
-  &:hover { background: rgba(239, 83, 80, 0.3); }
+  &:hover { background: rgba(122, 62, 134, 0.22); }
 }
 
 .carrito-vacio {
   text-align: center;
-  color: #4a2c5e;
-  padding: 30px 0;
+  color: var(--color-text-light);
+  padding: 2rem 0;
   font-style: italic;
 }
 
 .resumen {
-  margin-top: 12px;
-  padding-top: 12px;
-  border-top: 2px solid rgba(206, 147, 216, 0.25);
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1.5px solid var(--color-border);
 
   .fila {
     display: flex;
     justify-content: space-between;
-    padding: 5px 0;
-    color: #4a2c5e;
+    padding: 0.4rem 0;
+    color: var(--color-text-light);
 
     &.total {
-      font-size: 1.4em;
-      font-weight: bold;
-      color: #4a2c5e;
-      padding-top: 8px;
-
-      span:last-child {
-        background: linear-gradient(135deg, #ce93d8, #9c4cb5);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-      }
+      font-size: 1.35rem;
+      font-weight: 500;
+      color: var(--color-secondary);
+      padding-top: 0.5rem;
     }
   }
 }
 
 .btn-accion {
   width: 100%;
-  padding: 14px;
-  margin-top: 10px;
+  padding: 0.85rem;
+  margin-top: 0.6rem;
   border: none;
-  border-radius: 12px;
-  font-weight: bold;
-  font-size: 1.1em;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  font-size: 1rem;
   cursor: pointer;
-  transition: 0.3s;
+  transition: background 0.2s;
 }
 
 .btn-facturar {
-  background: linear-gradient(135deg, #ce93d8, #b39ddb);
-  color: white;
+  background: var(--color-secondary);
+  color: var(--color-white);
 
   &:hover {
-    background: linear-gradient(135deg, #e1bee7, #ce93d8);
-    transform: scale(1.02);
+    background: var(--color-secondary-light);
   }
 }
 
 .btn-limpiar {
-  background: rgba(239, 83, 80, 0.12);
-  color: #e53935;
-  border: 1px solid rgba(239, 83, 80, 0.2);
+  background: rgba(122, 62, 134, 0.08);
+  color: var(--color-primary);
+  border: 1.5px solid rgba(122, 62, 134, 0.2);
 
-  &:hover { background: rgba(239, 83, 80, 0.2); }
+  &:hover { background: rgba(122, 62, 134, 0.16); }
 }
 
 .modal-overlay {
   position: fixed;
   top: 0; left: 0;
   width: 100%; height: 100%;
-  background: rgba(75, 44, 94, 0.6);
-  backdrop-filter: blur(4px);
+  background: rgba(122, 62, 134, 0.55);
   z-index: 9998;
   display: flex;
   justify-content: center;
@@ -161,77 +154,78 @@ label {
 }
 
 .modal {
-  background: #f3e8ff;
-  border-radius: 20px;
-  padding: 35px;
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
   max-width: 500px;
   width: 90%;
-  border: 1px solid rgba(206, 147, 216, 0.3);
+  border: 1px solid var(--color-border);
   max-height: 80vh;
   overflow-y: auto;
+  box-shadow: var(--shadow-md);
 
   h2 {
-    color: #4a2c5e;
+    color: var(--color-secondary);
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 1.25rem;
+    font-size: 1.5rem;
   }
 }
 
 .modal-body {
   .modal-header {
     text-align: center;
-    margin-bottom: 15px;
-    padding-bottom: 15px;
-    border-bottom: 1px solid rgba(206, 147, 216, 0.2);
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--color-border);
 
     .tienda {
-      font-size: 1.8em;
-      font-weight: bold;
-      background: linear-gradient(135deg, #ce93d8, #9c4cb5);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      font-size: 1.6rem;
+      font-weight: 500;
+      color: var(--color-primary);
     }
-    .rif { color: #4a2c5e; font-size: 0.85em; margin-top: 3px; }
-    .factura-nro { color: #4a2c5e; margin-top: 5px; }
-    .fecha { color: #4a2c5e; font-size: 0.85em; }
+    .rif { color: var(--color-text-light); font-size: 0.85rem; margin-top: 3px; }
+    .factura-nro { color: var(--color-secondary); margin-top: 5px; font-weight: 500; }
+    .fecha { color: var(--color-text-light); font-size: 0.85rem; }
   }
 
   .items-section {
-    margin: 12px 0;
-    padding: 10px 0;
-    border-top: 1px solid rgba(206, 147, 216, 0.15);
-    border-bottom: 1px solid rgba(206, 147, 216, 0.15);
+    margin: 0.75rem 0;
+    padding: 0.6rem 0;
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
   }
 }
 
 .detalle-fila {
   display: flex;
   justify-content: space-between;
-  padding: 6px 0;
-  color: #4a2c5e;
-  font-size: 0.95em;
+  padding: 0.4rem 0;
+  color: var(--color-text-light);
+  font-size: 0.95rem;
 
   &.total {
-    font-size: 1.3em;
-    font-weight: bold;
-    color: #4a2c5e;
-    border-top: 2px solid rgba(206, 147, 216, 0.2);
-    margin-top: 10px;
-    padding-top: 10px;
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--color-secondary);
+    border-top: 1.5px solid var(--color-border);
+    margin-top: 0.6rem;
+    padding-top: 0.6rem;
   }
 }
 
 .btn-cerrar {
   width: 100%;
-  padding: 12px;
-  margin-top: 18px;
-  background: linear-gradient(135deg, #ce93d8, #b39ddb);
-  color: white;
+  padding: 0.8rem;
+  margin-top: 1.1rem;
+  background: var(--color-secondary);
+  color: var(--color-white);
   border: none;
-  border-radius: 12px;
-  font-weight: bold;
-  font-size: 1em;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  font-size: 1rem;
   cursor: pointer;
+  transition: background 0.2s;
 
-  &:hover { background: linear-gradient(135deg, #e1bee7, #ce93d8); }
+  &:hover { background: var(--color-secondary-light); }
 }
