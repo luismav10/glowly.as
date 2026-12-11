@@ -291,6 +291,7 @@ export class FacturaService {
         { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/leggins/leggins-gris.jpeg' },
         { nombre: 'Azul', hex: '#083766', imagen: 'assets/images/leggins/leggins-azul.jpeg' },
         { nombre: 'Vino', hex: '#880e4f', imagen: 'assets/images/leggins/leggins-vino.jpeg' },
+        { nombre: 'Rosado', hex: '#ffabd8', imagen: 'assets/images/leggins/leggins-rosado.jpeg' },
       ],
     },
 
@@ -317,6 +318,7 @@ export class FacturaService {
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/shorts/short-running-negro.jpeg',agotado:true  },
         { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/shorts/short-running-celeste.jpeg',agotado:true  },
         { nombre: 'Rosado', hex: '#fcb4cc', imagen: 'assets/images/shorts/short-running-rosado.jpeg' },
+        { nombre: 'Amarillo', hex: '#fefe80', imagen: 'assets/images/shorts/short-running-amarillo.jpeg' },
       ],
     },
     {
