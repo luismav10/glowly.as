@@ -1,7 +1,6 @@
 @if (product(); as p) {
   <div class="detalle">
-    <a routerLink="/" class="detalle__back">← Volver a la tienda</a>
-
+    <button class="detalle__back" type="button" (click)="volver()">← Volver a la tienda</button>
     <div class="detalle__layout">
       <div class="detalle__media">
         <img class="detalle__img" [src]="image()" [alt]="p.nombre" />

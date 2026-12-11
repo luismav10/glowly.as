@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { DecimalPipe } from '@angular/common';
+import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { trigger, transition, style, animate } from '@angular/animations';
 import { CartService } from '../../services/cart.service';
@@ -7,7 +8,7 @@ import { CartItem } from '../../models/cart-item';
 
 @Component({
   selector: 'app-carrito',
-  imports: [DecimalPipe, RouterLink],
+  imports: [DecimalPipe, FormsModule, RouterLink],
   templateUrl: './carrito.component.html',
   styleUrl: './carrito.component.scss',
   animations: [
@@ -25,7 +26,12 @@ import { CartItem } from '../../models/cart-item';
 export class CarritoComponent {
   readonly cartService = inject(CartService);
 
-  private readonly whatsappNumber = '584246758929';
+  private readonly whatsappNumbers = [
+    { etiqueta: 'Opción 1', numero: '584246758929', mostrar: '+58 424-675-8929' },
+    { etiqueta: 'Opción 2', numero: '584120760006', mostrar: '+58 412-076-0006' },
+  ];
+
+  numeroSeleccionado = this.whatsappNumbers[0].numero;
 
   confirmarCompra(): void {
     const items = this.cartService.cartItems();
@@ -48,8 +54,12 @@ export class CarritoComponent {
       '¿Me ayudan a coordinar el pago y la entrega?',
     ].join('\n');
 
-    const url = `https://wa.me/${this.whatsappNumber}?text=${encodeURIComponent(mensaje)}`;
+    const url = `https://wa.me/${this.numeroSeleccionado}?text=${encodeURIComponent(mensaje)}`;
     window.open(url, '_blank', 'noopener,noreferrer');
+  }
+
+  get whatsappOpciones() {
+    return this.whatsappNumbers;
   }
 
   increase(item: CartItem): void {

@@ -77,9 +77,34 @@
     }
   }
 
+  &__numero-label {
+    display: block;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #7A3E86;
+    font-family: 'Inter', sans-serif;
+  }
+
+  &__numero {
+    width: 100%;
+    padding: 0.75rem 0.65rem;
+    border: 1px solid var(--color-border);
+    background: #FFFFFF;
+    color: #7A3E86;
+    font-size: 0.82rem;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+
+    &:focus { outline: none; border-color: #7A3E86; }
+  }
+
   &__checkout {
     width: 100%;
-    margin-top: 1.5rem;
+    margin-top: 1rem;
     background: #7A3E86;
     color: #FFFFFF;
     font-weight: 500;

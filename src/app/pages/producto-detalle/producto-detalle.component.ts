@@ -1,5 +1,6 @@
 import { Component, computed, effect, inject, signal } from '@angular/core';
-import { ActivatedRoute, RouterLink } from '@angular/router';
+import { Location } from '@angular/common';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { DecimalPipe } from '@angular/common';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { map } from 'rxjs';
@@ -16,6 +17,8 @@ import { ColorVariant, Product } from '../../models/product';
 })
 export class ProductoDetalleComponent {
   private route = inject(ActivatedRoute);
+  private router = inject(Router);
+  private location = inject(Location);
   private facturaService = inject(FacturaService);
   readonly cartService = inject(CartService);
   readonly favoritesService = inject(FavoritesService);
@@ -64,5 +67,13 @@ export class ProductoDetalleComponent {
     const c = this.selectedColor();
     if (!p || !c) return;
     this.favoritesService.toggle({ ...p, imagen: c.imagen });
+  }
+
+  volver() {
+    if (window.history.length > 1) {
+      this.location.back();
+    } else {
+      this.router.navigate(['/']);
+    }
   }
 }

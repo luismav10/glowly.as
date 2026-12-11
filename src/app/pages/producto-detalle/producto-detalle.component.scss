@@ -9,6 +9,10 @@
     text-transform: uppercase;
     color: #8a6f90;
     font-weight: 600;
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
     &:hover { color: #7A3E86; }
   }
 

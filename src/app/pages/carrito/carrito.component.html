@@ -43,6 +43,14 @@
           <span>Total</span>
           <span>${{ cartService.total() | number:'1.2-2' }}</span>
         </div>
+
+        <label class="carrito__numero-label" for="wa-number">Enviar pedido a</label>
+        <select id="wa-number" class="carrito__numero" [(ngModel)]="numeroSeleccionado">
+          @for (opcion of whatsappOpciones; track opcion.numero) {
+            <option [value]="opcion.numero">{{ opcion.mostrar }}</option>
+          }
+        </select>
+
         <button class="carrito__checkout" (click)="confirmarCompra()">Proceder al pago</button>
         <button class="carrito__clear" (click)="vaciar()">Vaciar carrito</button>
       </div>
