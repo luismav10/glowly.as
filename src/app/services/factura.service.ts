@@ -85,6 +85,9 @@ export class FacturaService {
         { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/buzos/buzo-musera-sport-celeste.jpeg' },
         { nombre: 'Crema', hex: '#efe2c6', imagen: 'assets/images/buzos/buzo-musera-sport-crema.jpeg' },
         { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/buzos/buzo-musera-sport-vinotinto.jpeg' },
+        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/buzos/buzo-musera-sport-marron.jpeg' },
+        { nombre: 'Rosa Pálido', hex: '#f4c2c2', imagen: 'assets/images/buzos/buzo-musera-sport-rosa-palido.jpeg' },
+        { nombre: 'Rosa Pastel', hex: '#f7b6c8', imagen: 'assets/images/buzos/buzo-musera-sport-rosa-pastel.jpeg' },
       ],
     },
     {
@@ -314,9 +317,11 @@ export class FacturaService {
     },
     {
       id: 34, nombre: 'Leggins Premium Bota Campana', precio: 22, categoria: 'Leggins', icono: '🩱',
-      imagen: 'assets/images/leggins/leggins-premiun-bota-campana-azul.jpeg',
+      imagen: 'assets/images/leggins/leggins-premiun-bota-campana-rojo.jpeg',
       colores: [
+        { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/leggins/leggins-premiun-bota-campana-rojo.jpeg' },
         { nombre: 'Azul Oscuro', hex: '#27314d', imagen: 'assets/images/leggins/leggins-premiun-bota-campana-azul.jpeg' },
+        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/leggins/leggins-premium-bota-campana-gris.jpeg' },
       ],
     },
   ];
