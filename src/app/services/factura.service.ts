@@ -19,7 +19,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 3, nombre: 'Set Musera Sport', precio: 20, categoria: 'Sets', icono: '👕',
+      id: 3, nombre: 'Set Musera Sport', precio: 21, categoria: 'Sets', icono: '👕',
       imagen: 'assets/images/sets/set-muser-sport-negro.jpeg',
       colores: [
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/sets/set-muser-sport-negro.jpeg' },
@@ -41,7 +41,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 14, nombre: 'Enterizo Musera Sport', precio: 22, categoria: 'Enterizos', icono: '👗',
+      id: 14, nombre: 'Enterizo Musera Sport', precio: 23, categoria: 'Enterizos', icono: '👗',
       imagen: 'assets/images/enterizos/enterizo-musera-negro.jpeg',
       colores: [
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizos/enterizo-musera-negro.jpeg' },
@@ -49,7 +49,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 35, nombre: 'Set Musera Sport Corto', precio: 20, categoria: 'Sets', icono: '👕',
+      id: 35, nombre: 'Set Musera Sport Corto', precio: 21, categoria: 'Sets', icono: '👕',
       imagen: 'assets/images/sets/set-musera-sport-negro-corto.jpeg',
       colores: [
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/sets/set-musera-sport-negro-corto.jpeg' },
