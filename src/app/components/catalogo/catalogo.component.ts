@@ -1,7 +1,8 @@
-import { Component, computed, inject, signal } from '@angular/core';
+import { AfterViewInit, Component, computed, inject, signal } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { FormsModule } from '@angular/forms';
 import { FacturaService } from '../../services/factura.service';
+import { ScrollService } from '../../services/scroll.service';
 import { ProductoComponent } from '../producto/producto.component';
 
 @Component({
@@ -10,8 +11,9 @@ import { ProductoComponent } from '../producto/producto.component';
   templateUrl: './catalogo.component.html',
   styleUrl: './catalogo.component.scss',
 })
-export class CatalogoComponent {
+export class CatalogoComponent implements AfterViewInit {
   private facturaService = inject(FacturaService);
+  private scrollService = inject(ScrollService);
   private productos = toSignal(this.facturaService.productos$, { initialValue: [] });
 
   searchTerm = signal('');
@@ -31,4 +33,12 @@ export class CatalogoComponent {
       return matchesSearch && matchesCategory;
     });
   });
+
+  ngAfterViewInit(): void {
+    if (this.scrollService.restaurarCatalogo) {
+      const y = this.scrollService.catalogoScroll;
+      this.scrollService.restaurarCatalogo = false;
+      window.scrollTo(0, y);
+    }
+  }
 }

@@ -1,8 +1,9 @@
 import { Component, input, inject, signal, OnInit } from '@angular/core';
 import { DecimalPipe } from '@angular/common';
-import { RouterLink } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 import { Product, ColorVariant } from '../../models/product';
 import { FavoritesService } from '../../services/favorites.service';
+import { ScrollService } from '../../services/scroll.service';
 
 @Component({
   selector: 'app-producto',
@@ -12,6 +13,8 @@ import { FavoritesService } from '../../services/favorites.service';
 })
 export class ProductoComponent implements OnInit {
   private favoritesService = inject(FavoritesService);
+  private router = inject(Router);
+  private scrollService = inject(ScrollService);
 
   product = input.required<Product>();
 
@@ -33,5 +36,12 @@ export class ProductoComponent implements OnInit {
 
   toggleFavorito(): void {
     this.favoritesService.toggle(this.product());
+  }
+
+  guardarScroll(): void {
+    if (this.router.url === '/') {
+      this.scrollService.catalogoScroll = window.scrollY;
+      this.scrollService.restaurarCatalogo = true;
+    }
   }
 }

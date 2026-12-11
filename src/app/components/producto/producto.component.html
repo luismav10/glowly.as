@@ -1,5 +1,5 @@
 <div class="producto-card">
-  <a class="img-wrapper" [routerLink]="['/producto', product().id]">
+  <a class="img-wrapper" [routerLink]="['/producto', product().id]" (click)="guardarScroll()">
     <img [src]="imagenParaMostrar()" [alt]="product().nombre" />
 
     <button
@@ -17,11 +17,11 @@
 
   <div class="info">
     <p class="categoria">{{ product().categoria }}</p>
-    <h3 class="nombre"><a [routerLink]="['/producto', product().id]">{{ product().nombre }}</a></h3>
+    <h3 class="nombre"><a [routerLink]="['/producto', product().id]" (click)="guardarScroll()">{{ product().nombre }}</a></h3>
 
     <div class="info-footer">
       <p class="precio">${{ product().precio | number:'1.2-2' }}</p>
-      <a class="btn-ver" [routerLink]="['/producto', product().id]">
+      <a class="btn-ver" [routerLink]="['/producto', product().id]" (click)="guardarScroll()">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
           <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/>
           <circle cx="12" cy="12" r="2.7"/>

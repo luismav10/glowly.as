@@ -26,6 +26,10 @@ import { CartItem } from '../../models/cart-item';
 export class CarritoComponent {
   readonly cartService = inject(CartService);
 
+  constructor() {
+    window.scrollTo(0, 0);
+  }
+
   private readonly whatsappNumbers = [
     { etiqueta: 'Opción 1', numero: '584246758929', mostrar: '+58 424-675-8929' },
     { etiqueta: 'Opción 2', numero: '584120760006', mostrar: '+58 412-076-0006' },
@@ -51,7 +55,7 @@ export class CarritoComponent {
       '',
       `Total: $${this.cartService.total().toFixed(2)}`,
       '',
-      '¿Me ayudan a coordinar el pago y la entrega?',
+      '¿Me confirman la disponibilidad de tallas para poder procesar mi orden?',
     ].join('\n');
 
     const url = `https://wa.me/${this.numeroSeleccionado}?text=${encodeURIComponent(mensaje)}`;

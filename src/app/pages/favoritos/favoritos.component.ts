@@ -20,4 +20,8 @@ import { ProductoComponent } from '../../components/producto/producto.component'
 })
 export class FavoritosComponent {
   readonly favoritesService = inject(FavoritesService);
+
+  constructor() {
+    window.scrollTo(0, 0);
+  }
 }

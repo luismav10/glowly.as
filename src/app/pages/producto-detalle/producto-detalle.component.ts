@@ -31,6 +31,7 @@ export class ProductoDetalleComponent {
   private lastProductId: number | null = null;
 
   constructor() {
+    window.scrollTo(0, 0);
     effect(() => {
       const p = this.product();
       if (!p) {
