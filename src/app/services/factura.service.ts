@@ -76,12 +76,13 @@ export class FacturaService {
     },
     {
       id: 44, nombre: 'Set Tela Fría Manga Corta', precio: 22, categoria: 'Sets', icono: '👕',
-      imagen: 'assets/images/sets/set-tela-fria-manga-corta-azul-marino.jpeg',
+      imagen: 'assets/images/sets/set-tela-fria-manga-corta-negro.jpg',
       colores: [
-        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/sets/set-tela-fria-manga-corta-azul-marino.jpeg' },
+        { nombre: 'Negro', hex: '#000000', imagen: 'assets/images/sets/set-tela-fria-manga-corta-negro.jpg' },
+        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/sets/set-tela-fria-manga-corta-azul-marino.jpeg', agotado:true },
         { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/sets/set-tela-fria-manga-corta-vinotinto.jpeg' },
-        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/sets/set-tela-fria-manga-corta-marron.jpeg' },
-        { nombre: 'Morado Oscuro', hex: '#4a148c', imagen: 'assets/images/sets/set-tela-fria-manga-corta-morado-oscuro.jpeg' },
+        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/sets/set-tela-fria-manga-corta-marron.jpeg',agotado:true },
+        { nombre: 'Morado Oscuro', hex: '#4a148c', imagen: 'assets/images/sets/set-tela-fria-manga-corta-morado-oscuro.jpeg', agotado:true },
       ],
     },
     {
@@ -139,6 +140,7 @@ export class FacturaService {
         { nombre: 'Beige', hex: '#d8c3a5', imagen: 'assets/images/cardigans/cardigan-deportivo-beige.jpeg' },
         { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/cardigans/cardigan-deportivo-amarillo.jpeg' },
         { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/cardigans/cardigan-deportivo-blanco.jpeg' },
+        { nombre: 'Rosado', hex: '#ffcefc', imagen: 'assets/images/cardigans/cardigan-deportivo-rosado.jpeg' },
       ],
     },
     {
@@ -170,6 +172,7 @@ export class FacturaService {
       imagen: 'assets/images/sets/set-dupe-dfyne-rosado.jpeg',
       colores: [
         { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/sets/set-dupe-dfyne-rosado.jpeg',agotado:true  },
+        { nombre: 'Celeste', hex: '#7ba9ee', imagen: 'assets/images/sets/set-dupe-dfyne-celeste.jpeg' },
         { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-dupe-dfyne-azul-electrico.jpeg' },
         { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-dupe-dfyne-morado.jpeg' },
         { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/sets/set-dupe-dfyne-rojo.jpeg' },
@@ -262,6 +265,7 @@ export class FacturaService {
       imagen: 'assets/images/shorts/short-premium-corte-v-marron.jpeg',
       colores: [
         { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/shorts/short-premium-corte-v-marron.jpeg' },
+        { nombre: 'Morado', hex: '#714b7a', imagen: 'assets/images/shorts/short-premium-corte-v-morado.jpeg' },
       ],
     },
 
@@ -312,7 +316,7 @@ export class FacturaService {
         { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/shorts/short-running-blanco.jpeg' },
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/shorts/short-running-negro.jpeg',agotado:true  },
         { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/shorts/short-running-celeste.jpeg',agotado:true  },
-        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/shorts/short-running-rosado.jpeg' },
+        { nombre: 'Rosado', hex: '#fcb4cc', imagen: 'assets/images/shorts/short-running-rosado.jpeg' },
       ],
     },
     {
