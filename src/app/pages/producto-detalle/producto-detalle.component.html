@@ -14,7 +14,12 @@
         <div class="detalle__block">
           <div class="detalle__label-row">
             <span class="detalle__label">Color</span>
-            <span class="detalle__selected">{{ selectedColor()?.nombre }}</span>
+            <span class="detalle__selected">
+              {{ selectedColor()?.nombre }}
+              @if (agotadoSeleccionado()) {
+                <span class="detalle__agotado-tag">Agotado</span>
+              }
+            </span>
           </div>
 
           <div class="detalle__colors">
@@ -22,9 +27,10 @@
               <button
                 class="color-opcion"
                 [class.activo]="selectedColor()?.nombre === color.nombre"
+                [class.agotado]="color.agotado"
                 (click)="selectColor(color)"
-                [attr.aria-label]="color.nombre"
-                [attr.title]="color.nombre"
+                [attr.aria-label]="color.agotado ? color.nombre + ' (agotado)' : color.nombre"
+                [attr.title]="color.agotado ? color.nombre + ' (agotado)' : color.nombre"
                 type="button"
               >
                 <span class="color-swatch" [style.background]="color.hex"></span>
@@ -34,8 +40,8 @@
         </div>
 
         <div class="detalle__actions">
-          <button class="btn-cart" (click)="addToCart()">
-            {{ cartService.has(p.id) ? 'Agregado al carrito' : 'Agregar al carrito' }}
+          <button class="btn-cart" (click)="addToCart()" [disabled]="!selectedColor() || agotadoSeleccionado()">
+            {{ agotadoSeleccionado() ? 'Agotado' : (cartService.has(p.id) ? 'Agregado al carrito' : 'Agregar al carrito') }}
           </button>
           <button class="btn-fav" (click)="toggleFav()" [class.activo]="favoritesService.isFavorite(p.id)">
             {{ favoritesService.isFavorite(p.id) ? '♥ En favoritos' : '♡ Guardar en favoritos' }}

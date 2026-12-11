@@ -22,8 +22,16 @@ export class ProductoComponent implements OnInit {
 
   ngOnInit() {
     const p = this.product();
-    const match = p.colores.find(c => c.imagen === p.imagen) ?? p.colores[0];
+    const match =
+      p.colores.find(c => c.imagen === p.imagen && !c.agotado) ??
+      p.colores.find(c => !c.agotado) ??
+      p.colores[0];
     this.colorSeleccionado.set(match);
+  }
+
+  todosAgotados(): boolean {
+    const p = this.product();
+    return p.colores.length > 0 && p.colores.every(c => c.agotado);
   }
 
   imagenParaMostrar(): string {

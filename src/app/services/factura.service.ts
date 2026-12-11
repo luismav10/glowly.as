@@ -85,6 +85,21 @@ export class FacturaService {
       ],
     },
     {
+      id: 52, nombre: 'Set Tela Fría Manga Larga', precio: 25, categoria: 'Sets', icono: '👕',
+      imagen: 'assets/images/sets/set-tela-fria-manga-larga-marron.jpeg',
+      colores: [
+        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/sets/set-tela-fria-manga-larga-marron.jpeg' },
+        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/sets/set-tela-fria-manga-larga-vinotinto.jpeg' },
+      ],
+    },
+    {
+      id: 51, nombre: 'Set Tela Fría Corte Cuadrado', precio: 21, categoria: 'Sets', icono: '👕',
+      imagen: 'assets/images/sets/set-tela-fria-corte-cuadrado-rosado.jpeg',
+      colores: [
+        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/sets/set-tela-fria-corte-cuadrado-rosado.jpeg' },
+      ],
+    },
+    {
       id: 45, nombre: 'Set Tela Fría con Bolsillo', precio: 22, categoria: 'Sets', icono: '👕',
       imagen: 'assets/images/sets/set-tela-fria-bolsillo-rosado.jpeg',
       colores: [
@@ -142,6 +157,15 @@ export class FacturaService {
       ],
     },
     {
+      id: 49, nombre: 'Top Premium Animal Print', precio: 10, categoria: 'Tops', icono: '👚',
+      imagen: 'assets/images/tops/top-premium-animal-print-marron.jpeg',
+      colores: [
+        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/tops/top-premium-animal-print-marron.jpeg' },
+        { nombre: 'Gris Oscuro', hex: '#424242', imagen: 'assets/images/tops/top-premium-animal-print-gris-oscuro.jpeg' },
+        { nombre: 'Gris Claro', hex: '#bdbdbd', imagen: 'assets/images/tops/top-premium-animal-print-gris-claro.jpeg' },
+      ],
+    },
+    {
       id: 41, nombre: 'Set DFYNE', precio: 21, categoria: 'Sets', icono: '👕',
       imagen: 'assets/images/sets/set-dupe-dfyne-rosado.jpeg',
       colores: [
@@ -163,6 +187,20 @@ export class FacturaService {
         { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-rojo.jpeg' },
         { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/sets/set-dupe-dfyne-celeste-redondo.jpeg' },
         { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/sets/set-dupe-dfyne-amarillo-redondo.jpeg' },
+      ],
+    },
+    {
+      id: 48, nombre: 'Set Premium Blusa de Tiros', precio: 23, categoria: 'Sets', icono: '👕',
+      imagen: 'assets/images/sets/set-premium-blusa-tiros-azul-electrico.jpeg',
+      colores: [
+        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/sets/set-premium-blusa-tiros-azul-marino.jpeg', agotado: true },
+        { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-premium-blusa-tiros-azul-electrico.jpeg' },
+        { nombre: 'Negro', hex: '#1a1a1a', imagen: 'assets/images/sets/set-premium-blusa-tiros-negro.jpeg', agotado: true },
+        { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/sets/set-premium-blusa-tiros-rojo.jpeg', agotado: true },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-premium-blusa-tiros-morado.jpeg', agotado: true },
+        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/sets/set-premium-blusa-tiros-rosado.jpeg', agotado: true },
+        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/sets/set-premium-blusa-tiros-vinotinto.jpeg', agotado: true },
+        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/sets/set-premium-blusa-tiros-gris.jpeg', agotado: true },
       ],
     },
     {
@@ -217,6 +255,13 @@ export class FacturaService {
         { nombre: 'Azul Marino', hex: '#183048', imagen: 'assets/images/shorts/short-premium-azul-marino.jpeg' },
         { nombre: 'Rosado', hex: '#d8a8c0', imagen: 'assets/images/shorts/short-premium-rosado.jpeg' },
         { nombre: 'Gris', hex: '#9a9a9a', imagen: 'assets/images/shorts/short-premium-gris.jpeg' },
+      ],
+    },
+    {
+      id: 53, nombre: 'Short Premium Corte V', precio: 12, categoria: 'Shorts', icono: '🩳',
+      imagen: 'assets/images/shorts/short-premium-corte-v-marron.jpeg',
+      colores: [
+        { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/shorts/short-premium-corte-v-marron.jpeg' },
       ],
     },
 
@@ -324,6 +369,14 @@ export class FacturaService {
       colores: [
         { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/chaquetas/chaqueta-deportiva-larga-blanca.jpeg' },
         { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/chaquetas/chaqueta-deportiva-larga-deportiva-marron.jpeg' },
+      ],
+    },
+    {
+      id: 50, nombre: 'Chaqueta Manga Corta', precio: 11, categoria: 'Chaquetas', icono: '🧥',
+      imagen: 'assets/images/chaquetas/chaqueta-manga-corta-rosada.jpeg',
+      colores: [
+        { nombre: 'Rosada', hex: '#f48fb1', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-rosada.jpeg' },
+        { nombre: 'Negra', hex: '#1a1a1a', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-negra.jpeg' },
       ],
     },
     {

@@ -38,7 +38,7 @@ export class CatalogoComponent implements AfterViewInit {
     if (this.scrollService.restaurarCatalogo) {
       const y = this.scrollService.catalogoScroll;
       this.scrollService.restaurarCatalogo = false;
-      window.scrollTo(0, y);
+      window.scrollTo({ top: y, left: 0, behavior: 'instant' as ScrollBehavior });
     }
   }
 }

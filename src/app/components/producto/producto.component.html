@@ -2,6 +2,10 @@
   <a class="img-wrapper" [routerLink]="['/producto', product().id]" (click)="guardarScroll()">
     <img [src]="imagenParaMostrar()" [alt]="product().nombre" />
 
+    @if (todosAgotados()) {
+      <span class="agotado-badge">Agotado</span>
+    }
+
     <button
       class="fav-btn"
       [class.activo]="esFavorito()"

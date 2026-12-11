@@ -89,6 +89,21 @@
   &__selected {
     font-size: 0.85rem;
     color: #6a4a72;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  &__agotado-tag {
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #b23a48;
+    border: 1px solid rgba(178, 58, 72, 0.4);
+    border-radius: 999px;
+    padding: 0.12rem 0.5rem;
+    line-height: 1.4;
   }
 
   &__colors {
@@ -104,6 +119,7 @@
     border: 2px solid transparent;
     padding: 3px;
     background: transparent;
+    position: relative;
     transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
 
     .color-swatch {
@@ -119,6 +135,26 @@
     &.activo {
       border-color: #7A3E86;
       box-shadow: 0 0 0 3px rgba(199, 139, 192, 0.25);
+    }
+
+    &.agotado {
+      opacity: 0.45;
+
+      &::after {
+        content: '';
+        position: absolute;
+        inset: 7px;
+        border-radius: 50%;
+        background: linear-gradient(
+          to top left,
+          transparent calc(50% - 1px),
+          #b23a48 calc(50% - 1px),
+          #b23a48 calc(50% + 1px),
+          transparent calc(50% + 1px)
+        );
+      }
+
+      &:hover { transform: none; }
     }
   }
 
@@ -141,6 +177,14 @@
     transition: background 0.2s, transform 0.2s;
     box-shadow: 0 10px 24px rgba(122, 62, 134, 0.2);
     &:hover { background: #5f2f69; transform: translateY(-1px); }
+
+    &:disabled {
+      background: #C9B9CC;
+      color: #F6F0F5;
+      cursor: not-allowed;
+      box-shadow: none;
+      transform: none;
+    }
   }
 
   .btn-fav {

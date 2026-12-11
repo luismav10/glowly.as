@@ -31,7 +31,7 @@ export class ProductoDetalleComponent {
   private lastProductId: number | null = null;
 
   constructor() {
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
     effect(() => {
       const p = this.product();
       if (!p) {
@@ -41,9 +41,23 @@ export class ProductoDetalleComponent {
       }
       if (this.lastProductId !== p.id) {
         this.lastProductId = p.id;
-        this.selectedColor.set(p.colores[0] ?? null);
+        const match =
+          p.colores.find(c => c.imagen === p.imagen && !c.agotado) ??
+          p.colores.find(c => !c.agotado) ??
+          p.colores[0] ??
+          null;
+        this.selectedColor.set(match);
       }
     });
+  }
+
+  agotadoSeleccionado(): boolean {
+    return !!this.selectedColor()?.agotado;
+  }
+
+  todosAgotados(): boolean {
+    const p = this.product();
+    return !!p && p.colores.length > 0 && p.colores.every(c => c.agotado);
   }
 
   image(): string {
@@ -59,7 +73,7 @@ export class ProductoDetalleComponent {
   addToCart() {
     const p = this.product();
     const c = this.selectedColor();
-    if (!p || !c) return;
+    if (!p || !c || c.agotado) return;
     this.cartService.add(p, c);
   }
 

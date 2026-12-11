@@ -2,6 +2,7 @@ export interface ColorVariant {
   nombre: string;
   hex: string;
   imagen: string;
+  agotado?: boolean;
 }
 
 export interface Product {
