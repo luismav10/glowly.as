@@ -216,7 +216,6 @@
     outline: none;
     transition: border-color 0.2s;
 
-<<<<<<< HEAD
     &::placeholder {
       color: #4a2c5e;
     }
@@ -225,10 +224,10 @@
       box-shadow: 0 0 0 3px rgba(156, 76, 181, 0.15);
       background: rgba(255, 255, 255, 0.85);
     }
-=======
+
     &::placeholder { color: #a88dad; }
     &:focus { border-bottom-color: #7A3E86; }
->>>>>>> 55db1e9 (new design)
+
   }
 
   .limpiar {

@@ -225,13 +225,8 @@ export class FacturaService {
     },
 
     {
-<<<<<<< HEAD
-      id: 32, nombre: 'Vestido Deportivo', precio: 20, categoria: 'Vestidos', icono: '👗',
-      imagen: 'assets/images/vestido-deportivo-vino.jpeg',
-=======
       id: 32, nombre: 'Vestido Deportivo', precio: 16, categoria: 'Vestidos', icono: '👗',
       imagen: 'assets/images/vestidos/vestido-deportivo-vino.jpeg',
->>>>>>> 55db1e9 (new design)
       colores: [
         { nombre: 'Vino', hex: '#880e4f', imagen: 'assets/images/vestidos/vestido-deportivo-vino.jpeg' },
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/vestidos/vestido-deportivo-negro.jpeg' },
@@ -274,13 +269,8 @@ export class FacturaService {
       ],
     },
     {
-<<<<<<< HEAD
-      id: 29, nombre: 'Enterizo', precio: 19, categoria: 'Enterizos', icono: '👗',
-      imagen: 'assets/images/enterizo-premium-negro.jpeg',
-=======
       id: 29, nombre: 'Enterizo Premium', precio: 19, categoria: 'Enterizos', icono: '👗',
       imagen: 'assets/images/enterizos/enterizo-premium-negro.jpeg',
->>>>>>> 55db1e9 (new design)
       colores: [
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizos/enterizo-premium-negro.jpeg' },
         { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/enterizos/enterizo-premium-marron.jpeg' },
