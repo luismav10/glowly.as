@@ -389,6 +389,30 @@ export class FacturaService {
         { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/leggins/leggins-premium-bota-campana-gris.jpeg' },
       ],
     },
+
+        {
+      id: 54, nombre: 'Lencería', precio: 13, categoria: 'Lencería', icono: '🩱',
+      imagen: 'assets/images/lenceria/lenceria-negro-pr.jpeg',
+      colores: [
+        { nombre: 'Negro', hex: '#151515', imagen: 'assets/images/lenceria/lenceria-negro-pr.jpeg' },
+        { nombre: 'Azul', hex: '#2023d0', imagen: 'assets/images/lenceria/lenceria-azul.jpeg' },
+        { nombre: 'Negr', hex: '#121111', imagen: 'assets/images/lenceria/lenceria-negra-br.jpeg' },
+        { nombre: 'Rojo', hex: '#8a1333', imagen: 'assets/images/lenceria/lenceria-rojo.jpeg' },
+        { nombre: 'Neg', hex: '#000000', imagen: 'assets/images/lenceria/lenceria-negra-ar.jpeg' },
+        
+      ],
+      
+    },
+
+        {
+      id: 55, nombre: 'Lencería', precio: 9, categoria: 'Lencería', icono: '🩱',
+      imagen: 'assets/images/lenceria/lenceria-azul.jpeg',
+      colores: [
+        { nombre: 'Rojo', hex: '#8a1333', imagen: 'assets/images/lenceria/lenceria-vinotinto.jpeg' },
+        { nombre: 'Mix', hex: '#8f8b8b', imagen: 'assets/images/lenceria/lenceria-mix.jpeg' },
+      ],
+      
+    },
   ];
 
   private carritoSubject = new BehaviorSubject<CartItem[]>([]);
