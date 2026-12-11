@@ -64,7 +64,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 40, nombre: 'Enterizo Tela Fría', precio: 26, categoria: 'Enterizos', icono: '👗',
+      id: 40, nombre: 'Enterizo Tela Premium', precio: 26, categoria: 'Enterizos', icono: '👗',
       imagen: 'assets/images/enterizos/enterizo-tela-fria-negro.jpeg',
       colores: [
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/enterizos/enterizo-tela-fria-negro.jpeg' },
@@ -75,7 +75,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 44, nombre: 'Set Tela Fría Manga Corta', precio: 21, categoria: 'Sets', icono: '👕',
+      id: 44, nombre: 'Set Tela Fría Manga Corta', precio: 22, categoria: 'Sets', icono: '👕',
       imagen: 'assets/images/sets/set-tela-fria-manga-corta-azul-marino.jpeg',
       colores: [
         { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/sets/set-tela-fria-manga-corta-azul-marino.jpeg' },
@@ -85,7 +85,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 45, nombre: 'Set Tela Fría con Bolsillo', precio: 21, categoria: 'Sets', icono: '👕',
+      id: 45, nombre: 'Set Tela Fría con Bolsillo', precio: 22, categoria: 'Sets', icono: '👕',
       imagen: 'assets/images/sets/set-tela-fria-bolsillo-rosado.jpeg',
       colores: [
         { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/sets/set-tela-fria-bolsillo-rosado.jpeg' },
@@ -154,7 +154,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 42, nombre: 'Set DFYNE Corte Redondo', precio: 21, categoria: 'Sets', icono: '👕',
+      id: 42, nombre: 'Set DFYNE Corte Redondo', precio: 25, categoria: 'Sets', icono: '👕',
       imagen: 'assets/images/sets/set-dupe-dfyne-redondo-negro.jpeg',
       colores: [
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-negro.jpeg' },
@@ -176,7 +176,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 37, nombre: 'Blusa de Tiros', precio: 11, categoria: 'Blusas', icono: '👚',
+      id: 37, nombre: 'Blusa de Tiros', precio: 12, categoria: 'Blusas', icono: '👚',
       imagen: 'assets/images/blusas/blusa-tiros-negro.jpeg',
       colores: [
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/blusas/blusa-tiros-negro.jpeg' },
@@ -191,7 +191,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 36, nombre: 'Blusa Corte Cuadrado', precio: 11, categoria: 'Blusas', icono: '👚',
+      id: 36, nombre: 'Blusa Corte Redondo', precio: 13, categoria: 'Blusas', icono: '👚',
       imagen: 'assets/images/blusas/blusa-cuadrado-negro.jpeg',
       colores: [
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/blusas/blusa-cuadrado-negro.jpeg' },
@@ -223,7 +223,7 @@ export class FacturaService {
 
 
     {
-      id: 1, nombre: 'Franela de Compresión', precio: 9, categoria: 'Franelas de Compresión', icono: '🧥',
+      id: 1, nombre: 'Franela de Compresión', precio: 10, categoria: 'Franelas de Compresión', icono: '🧥',
       imagen: 'assets/images/franelas-compresion/buzo-blanco.jpeg',
       colores: [
         { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/franelas-compresion/buzo-blanco.jpeg' },
@@ -235,7 +235,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 7, nombre: 'Pants Deportivos', precio: 17, categoria: 'Pants', icono: '🩱',
+      id: 7, nombre: 'Pants Deportivos', precio: 18, categoria: 'Pants', icono: '🩱',
       imagen: 'assets/images/leggins/leggins-negro.jpeg',
       colores: [
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/leggins/leggins-negro.jpeg' },
@@ -246,7 +246,7 @@ export class FacturaService {
     },
 
     {
-      id: 12, nombre: 'Leggins', precio: 12, categoria: 'Leggins', icono: '🩱',
+      id: 12, nombre: 'Leggins', precio: 13, categoria: 'Leggins', icono: '🩱',
       imagen: 'assets/images/leggins/leggins-marron.jpeg',
       colores: [
         { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/leggins/leggins-marron.jpeg' },
@@ -261,7 +261,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 15, nombre: 'Falda Short Running', precio: 12, categoria: 'Shorts', icono: '🩳',
+      id: 15, nombre: 'Falda Short Running', precio: 13, categoria: 'Shorts', icono: '🩳',
       imagen: 'assets/images/shorts/short-running-negro.jpeg',
       colores: [
         { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/shorts/short-running-blanco.jpeg' },
@@ -271,14 +271,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 18, nombre: 'Set Animal Print', precio: 19, categoria: 'Sets', icono: '👕',
-      imagen: 'assets/images/sets/set-animal-print.jpeg',
-      colores: [
-        { nombre: 'Animal Print', hex: '#7a5c44', imagen: 'assets/images/sets/set-animal-print.jpeg' },
-      ],
-    },
-    {
-      id: 20, nombre: 'Medias Básicas', precio: 1.5, categoria: 'Medias', icono: '🧦',
+      id: 20, nombre: 'Medias Básicas', precio: 2, categoria: 'Medias', icono: '🧦',
       imagen: 'assets/images/medias/medias-basicas.jpeg',
       colores: [
         { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/medias/medias-basicas.jpeg' },
@@ -298,7 +291,7 @@ export class FacturaService {
     },
 
     {
-      id: 32, nombre: 'Vestido Deportivo', precio: 16, categoria: 'Vestidos', icono: '👗',
+      id: 32, nombre: 'Vestido Deportivo', precio: 21, categoria: 'Vestidos', icono: '👗',
       imagen: 'assets/images/vestidos/vestido-deportivo-vino.jpeg',
       colores: [
         { nombre: 'Vino', hex: '#880e4f', imagen: 'assets/images/vestidos/vestido-deportivo-vino.jpeg' },
@@ -314,7 +307,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 25, nombre: 'Leggins Premium', precio: 18, categoria: 'Leggins', icono: '🩱',
+      id: 25, nombre: 'Leggins Premium', precio: 19, categoria: 'Leggins', icono: '🩱',
       imagen: 'assets/images/leggins/leggins-premium-negro.jpeg',
       colores: [
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/leggins/leggins-premium-negro.jpeg' },
@@ -326,7 +319,7 @@ export class FacturaService {
       ],
     },
     {
-      id: 26, nombre: 'Chaqueta Deportiva Manga Larga', precio: 14, categoria: 'Chaquetas', icono: '🧥',
+      id: 26, nombre: 'Chaqueta Deportiva Manga Larga', precio: 15, categoria: 'Chaquetas', icono: '🧥',
       imagen: 'assets/images/chaquetas/chaqueta-deportiva-larga-blanca.jpeg',
       colores: [
         { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/chaquetas/chaqueta-deportiva-larga-blanca.jpeg' },
@@ -334,14 +327,14 @@ export class FacturaService {
       ],
     },
     {
-      id: 28, nombre: 'Leggins Musera Sport', precio: 16, categoria: 'Leggins', icono: '🩱',
+      id: 28, nombre: 'Leggins Musera Sport', precio: 17, categoria: 'Leggins', icono: '🩱',
       imagen: 'assets/images/leggins/leggins-musera-sport-negro.jpeg',
       colores: [
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/leggins/leggins-musera-sport-negro.jpeg' },
       ],
     },
     {
-      id: 34, nombre: 'Leggins Premium Bota Campana', precio: 22, categoria: 'Leggins', icono: '🩱',
+      id: 34, nombre: 'Leggins Premium Bota Campana', precio: 23, categoria: 'Leggins', icono: '🩱',
       imagen: 'assets/images/leggins/leggins-premiun-bota-campana-rojo.jpeg',
       colores: [
         { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/leggins/leggins-premiun-bota-campana-rojo.jpeg' },
