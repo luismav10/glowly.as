@@ -241,7 +241,7 @@ export class FacturaService {
         { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/blusas/blusa-cuadrado-azul-marino.jpeg',agotado:true  },
         { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/blusas/blusa-cuadrado-amarillo.jpeg',agotado:true  },
         { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/blusas/blusa-cuadrado-morado.jpeg',agotado:true  },
-        { nombre: 'Rojo', hex: '#bd1111', imagen: 'assets/images/blusas/blusa-cuadrado-rojo.jpeg' },
+        { nombre: 'Rojo', hex: '#bd1111', imagen: 'assets/images/blusas/blusa-cuadrado-rojo.jpeg',agotado:true  },
       ],
     },
     {
@@ -287,10 +287,10 @@ export class FacturaService {
       id: 7, nombre: 'Pants Deportivos', precio: 18, categoria: 'Pants', icono: '🩱',
       imagen: 'assets/images/leggins/leggins-negro.jpeg',
       colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/leggins/leggins-negro.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/leggins/leggins-negro.jpeg',agotado:true  },
         { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/leggins/leggins-gris.jpeg' },
-        { nombre: 'Azul', hex: '#083766', imagen: 'assets/images/leggins/leggins-azul.jpeg' },
-        { nombre: 'Vino', hex: '#880e4f', imagen: 'assets/images/leggins/leggins-vino.jpeg' },
+        { nombre: 'Azul', hex: '#083766', imagen: 'assets/images/leggins/leggins-azul.jpeg',agotado:true  },
+        { nombre: 'Vino', hex: '#880e4f', imagen: 'assets/images/leggins/leggins-vino.jpeg',agotado:true  },
         { nombre: 'Rosado', hex: '#ffabd8', imagen: 'assets/images/leggins/leggins-rosado.jpeg' },
       ],
     },
