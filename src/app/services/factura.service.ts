@@ -370,7 +370,7 @@ export class FacturaService {
       imagen: 'assets/images/chaquetas/chaqueta-manga-corta-rosada.jpeg',
       colores: [
         { nombre: 'Rosada', hex: '#f48fb1', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-rosada.jpeg' },
-        { nombre: 'Negra', hex: '#1a1a1a', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-negra.jpeg' },
+        { nombre: 'Negra', hex: '#1a1a1a', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-negra.jpeg', agotado: true },
       ],
     },
     {
