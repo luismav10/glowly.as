@@ -82,7 +82,7 @@ export class FacturaService {
         { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/sets/set-tela-fria-manga-corta-azul-marino.jpeg', agotado:true },
         { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/sets/set-tela-fria-manga-corta-vinotinto.jpeg' },
         { nombre: 'Marrón', hex: '#6d4c41', imagen: 'assets/images/sets/set-tela-fria-manga-corta-marron.jpeg',agotado:true },
-        { nombre: 'Morado Oscuro', hex: '#4a148c', imagen: 'assets/images/sets/set-tela-fria-manga-corta-morado-oscuro.jpeg' },
+        { nombre: 'Morado Oscuro', hex: '#4a148c', imagen: 'assets/images/sets/set-tela-fria-manga-corta-morado-oscuro.jpeg', agotado: true },
       ],
     },
     {
