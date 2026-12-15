@@ -197,7 +197,7 @@ export class FacturaService {
       imagen: 'assets/images/sets/set-premium-blusa-tiros-azul-electrico.jpeg',
       colores: [
         { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/sets/set-premium-blusa-tiros-azul-marino.jpeg', agotado: true },
-        { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-premium-blusa-tiros-azul-electrico.jpeg' },
+        { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-premium-blusa-tiros-azul-electrico.jpeg', agotado: true },
         { nombre: 'Negro', hex: '#1a1a1a', imagen: 'assets/images/sets/set-premium-blusa-tiros-negro.jpeg', agotado: true },
         { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/sets/set-premium-blusa-tiros-rojo.jpeg', agotado: true },
         { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-premium-blusa-tiros-morado.jpeg', agotado: true },
