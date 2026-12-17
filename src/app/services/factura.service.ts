@@ -187,7 +187,7 @@ export class FacturaService {
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-negro.jpeg',agotado:true  },
         { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-azul-electrico.jpeg',agotado:true  },
         { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-morado.jpeg' },
-        { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-rojo.jpeg' },
+        { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-rojo.jpeg', agotado: true },
         { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/sets/set-dupe-dfyne-celeste-redondo.jpeg',agotado:true  },
         { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/sets/set-dupe-dfyne-amarillo-redondo.jpeg',agotado:true  },
       ],
@@ -302,7 +302,7 @@ export class FacturaService {
         { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/leggins/leggins-gris.jpeg' },
         { nombre: 'Azul', hex: '#083766', imagen: 'assets/images/leggins/leggins-azul.jpeg',agotado:true  },
         { nombre: 'Vino', hex: '#880e4f', imagen: 'assets/images/leggins/leggins-vino.jpeg',agotado:true  },
-        { nombre: 'Rosado', hex: '#ffabd8', imagen: 'assets/images/leggins/leggins-rosado.jpeg' },
+        { nombre: 'Rosado', hex: '#ffabd8', imagen: 'assets/images/leggins/leggins-rosado.jpeg', agotado: true },
       ],
     },
 
@@ -399,7 +399,7 @@ export class FacturaService {
         { nombre: 'Azul Oscuro', hex: '#27314d', imagen: 'assets/images/leggins/leggins-premiun-bota-campana-azul.jpeg', agotado: true },
         { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/leggins/leggins-premium-bota-campana-gris.jpeg' },
         { nombre: 'Morado', hex: '#7b5a86', imagen: 'assets/images/leggins/leggins-premium-bota-campana-morado.jpeg' },
-        { nombre: 'Negro', hex: '#1a1a1a', imagen: 'assets/images/leggins/leggins-premium-bota-campana-negro.jpeg' },
+        { nombre: 'Negro', hex: '#1a1a1a', imagen: 'assets/images/leggins/leggins-premium-bota-campana-negro.jpeg', agotado: true },
       ],
     },
 
