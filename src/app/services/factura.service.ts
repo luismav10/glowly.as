@@ -380,7 +380,7 @@ export class FacturaService {
       id: 50, nombre: 'Chaqueta Manga Corta', precio: 11, categoria: 'Chaquetas', icono: '🧥',
       imagen: 'assets/images/chaquetas/chaqueta-manga-corta-rosada.jpeg',
       colores: [
-        { nombre: 'Rosada', hex: '#f48fb1', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-rosada.jpeg' },
+        { nombre: 'Rosada', hex: '#f48fb1', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-rosada.jpeg', agotado: true },
         { nombre: 'Negra', hex: '#1a1a1a', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-negra.jpeg', agotado: true },
       ],
     },
