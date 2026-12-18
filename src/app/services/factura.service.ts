@@ -214,7 +214,7 @@ export class FacturaService {
         { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/sets/set-leggins-rosado.jpeg' },
         { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-leggins-morado.jpeg' },
         { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/sets/set-leggins-amarillo.jpeg' },
-        { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-leggins-azul-electrico.jpeg' },
+        { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-leggins-azul-electrico.jpeg', agotado: true },
       ],
     },
     {
@@ -380,7 +380,7 @@ export class FacturaService {
       id: 50, nombre: 'Chaqueta Manga Corta', precio: 11, categoria: 'Chaquetas', icono: '🧥',
       imagen: 'assets/images/chaquetas/chaqueta-manga-corta-rosada.jpeg',
       colores: [
-        { nombre: 'Rosada', hex: '#f48fb1', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-rosada.jpeg', agotado: true },
+        { nombre: 'Rosada', hex: '#f48fb1', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-rosada.jpeg' },
         { nombre: 'Negra', hex: '#1a1a1a', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-negra.jpeg', agotado: true },
       ],
     },
@@ -395,10 +395,10 @@ export class FacturaService {
       id: 34, nombre: 'Leggins Premium Bota Campana', precio: 23, categoria: 'Leggins', icono: '🩱',
       imagen: 'assets/images/leggins/leggins-premiun-bota-campana-rojo.jpeg',
       colores: [
-        { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/leggins/leggins-premiun-bota-campana-rojo.jpeg' },
+        { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/leggins/leggins-premiun-bota-campana-rojo.jpeg', agotado: true },
         { nombre: 'Azul Oscuro', hex: '#27314d', imagen: 'assets/images/leggins/leggins-premiun-bota-campana-azul.jpeg', agotado: true },
         { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/leggins/leggins-premium-bota-campana-gris.jpeg' },
-        { nombre: 'Morado', hex: '#7b5a86', imagen: 'assets/images/leggins/leggins-premium-bota-campana-morado.jpeg' },
+        { nombre: 'Morado', hex: '#7b5a86', imagen: 'assets/images/leggins/leggins-premium-bota-campana-morado.jpeg', agotado: true },
         { nombre: 'Negro', hex: '#1a1a1a', imagen: 'assets/images/leggins/leggins-premium-bota-campana-negro.jpeg', agotado: true },
       ],
     },
