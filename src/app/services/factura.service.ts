@@ -49,6 +49,13 @@ export class FacturaService {
       ],
     },
     {
+      id: 57, nombre: 'Enterizo Musera Sport', precio: 26, categoria: 'Enterizos', icono: '👗',
+      imagen: 'assets/images/enterizos/enterizo-musera-sport-azul-marino-turquesa-talla-26.jpeg',
+      colores: [
+        { nombre: 'Azul Marino/Turquesa', hex: '#1f3a5f', imagen: 'assets/images/enterizos/enterizo-musera-sport-azul-marino-turquesa-talla-26.jpeg' },
+      ],
+    },
+    {
       id: 35, nombre: 'Set Musera Sport Corto', precio: 21, categoria: 'Sets', icono: '👕',
       imagen: 'assets/images/sets/set-musera-sport-negro-corto.jpeg',
       colores: [
