@@ -29,7 +29,7 @@ export class FacturaService {
         { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-musera-sport-morado.jpeg', agotado:true  },
         { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/sets/set-musera-sport-azul-marino.jpeg', agotado:true  },
         { nombre: 'Rojo', hex: '#bd1111', imagen: 'assets/images/sets/set-musera-sport-rojo.jpeg' },
-        { nombre: 'Crema', hex: '#efe2c6', imagen: 'assets/images/sets/set-musera-sport-crema.jpeg' },
+        { nombre: 'Crema', hex: '#efe2c6', imagen: 'assets/images/sets/set-musera-sport-crema.jpeg', agotado: true },
       ],
     },
     {
@@ -193,7 +193,7 @@ export class FacturaService {
       colores: [
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-negro.jpeg',agotado:true  },
         { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-azul-electrico.jpeg',agotado:true  },
-        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-morado.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-morado.jpeg', agotado: true },
         { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-rojo.jpeg', agotado: true },
         { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/sets/set-dupe-dfyne-celeste-redondo.jpeg',agotado:true  },
         { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/sets/set-dupe-dfyne-amarillo-redondo.jpeg',agotado:true  },
