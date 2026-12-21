@@ -232,7 +232,7 @@ export class FacturaService {
         { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/blusas/blusa-tiros-blanco.jpeg',agotado:true  },
         { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/blusas/blusa-tiros-gris.jpeg',agotado:true  },
         { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/blusas/blusa-tiros-celeste.jpeg',agotado:true  },
-        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/blusas/blusa-tiros-azul-marino.jpeg' },
+        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/blusas/blusa-tiros-azul-marino.jpeg', agotado: true },
         { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/blusas/blusa-tiros-amarilo.jpeg',agotado:true  },
         { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/blusas/blusa-tiros-morado.jpeg',agotado:true  },
         { nombre: 'Rojo', hex: '#bd1111', imagen: 'assets/images/blusas/blusa-tiros-rojo.jpeg',agotado:true  },
