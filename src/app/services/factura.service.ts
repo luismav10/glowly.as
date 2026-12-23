@@ -49,13 +49,6 @@ export class FacturaService {
       ],
     },
     {
-      id: 57, nombre: 'Enterizo Musera Sport', precio: 26, categoria: 'Enterizos', icono: '👗',
-      imagen: 'assets/images/enterizos/enterizo-musera-sport-azul-marino-turquesa-talla-26.jpeg',
-      colores: [
-        { nombre: 'Azul Marino/Turquesa', hex: '#1f3a5f', imagen: 'assets/images/enterizos/enterizo-musera-sport-azul-marino-turquesa-talla-26.jpeg' },
-      ],
-    },
-    {
       id: 35, nombre: 'Set Musera Sport Corto', precio: 21, categoria: 'Sets', icono: '👕',
       imagen: 'assets/images/sets/set-musera-sport-negro-corto.jpeg',
       colores: [
@@ -191,12 +184,12 @@ export class FacturaService {
       id: 42, nombre: 'Set DFYNE Corte Redondo', precio: 25, categoria: 'Sets', icono: '👕',
       imagen: 'assets/images/sets/set-dupe-dfyne-redondo-negro.jpeg',
       colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-negro.jpeg',agotado:true  },
-        { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-azul-electrico.jpeg',agotado:true  },
-        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-morado.jpeg', agotado: true },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-negro.jpeg' },
+        { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-azul-electrico.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-morado.jpeg' },
         { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-rojo.jpeg', agotado: true },
-        { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/sets/set-dupe-dfyne-celeste-redondo.jpeg',agotado:true  },
-        { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/sets/set-dupe-dfyne-amarillo-redondo.jpeg',agotado:true  },
+        { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/sets/set-dupe-dfyne-celeste-redondo.jpeg', agotado: true },
+        { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/sets/set-dupe-dfyne-amarillo-redondo.jpeg', agotado: true },
       ],
     },
     {
@@ -243,13 +236,13 @@ export class FacturaService {
       id: 36, nombre: 'Blusa Corte Redondo', precio: 13, categoria: 'Blusas', icono: '👚',
       imagen: 'assets/images/blusas/blusa-cuadrado-negro.jpeg',
       colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/blusas/blusa-cuadrado-negro.jpeg',agotado:true  },
-        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/blusas/blusa-cuadrado-blanco.jpeg',agotado:true  },
-        { nombre: 'Azul', hex: '#0B5ED7', imagen: 'assets/images/blusas/blusa-cuadrado-azul.jpeg',agotado:true  },
-        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/blusas/blusa-cuadrado-azul-marino.jpeg',agotado:true  },
-        { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/blusas/blusa-cuadrado-amarillo.jpeg',agotado:true  },
-        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/blusas/blusa-cuadrado-morado.jpeg',agotado:true  },
-        { nombre: 'Rojo', hex: '#bd1111', imagen: 'assets/images/blusas/blusa-cuadrado-rojo.jpeg',agotado:true  },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/blusas/blusa-cuadrado-negro.jpeg', agotado: true },
+        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/blusas/blusa-cuadrado-blanco.jpeg', agotado: true },
+        { nombre: 'Azul', hex: '#0B5ED7', imagen: 'assets/images/blusas/blusa-cuadrado-azul.jpeg', agotado: true },
+        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/blusas/blusa-cuadrado-azul-marino.jpeg', agotado: true },
+        { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/blusas/blusa-cuadrado-amarillo.jpeg', agotado: true },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/blusas/blusa-cuadrado-morado.jpeg' },
+        { nombre: 'Rojo', hex: '#bd1111', imagen: 'assets/images/blusas/blusa-cuadrado-rojo.jpeg' },
       ],
     },
     {
@@ -264,9 +257,10 @@ export class FacturaService {
         { nombre: 'Lila', hex: '#c8a2d8', imagen: 'assets/images/shorts/short-premium-lila.jpeg' },
         { nombre: 'Crema', hex: '#e6d3ba', imagen: 'assets/images/shorts/short-premium-crema.jpeg' },
         { nombre: 'Azul Marino', hex: '#183048', imagen: 'assets/images/shorts/short-premium-azul-marino.jpeg', agotado: true },
-        { nombre: 'Rosado', hex: '#d8a8c0', imagen: 'assets/images/shorts/short-premium-rosado.jpeg' },
+        { nombre: 'Rosado', hex: '#d8a8c0', imagen: 'assets/images/shorts/short-premium-rosado.jpeg', agotado: true },
         { nombre: 'Gris', hex: '#9a9a9a', imagen: 'assets/images/shorts/short-premium-gris.jpeg' },
         { nombre: 'Verde Oliva', hex: '#7a7f5a', imagen: 'assets/images/shorts/short-premium-verde-oliva.jpeg' },
+        { nombre: 'Verde Menta', hex: '#7ec8a8', imagen: 'assets/images/shorts/short-premium-verde-menta.jpeg' },
         { nombre: 'Blanco', hex: '#f0f0ee', imagen: 'assets/images/shorts/short-premium-blanco.jpeg' },
       ],
     },
@@ -285,12 +279,12 @@ export class FacturaService {
       id: 1, nombre: 'Franela de Compresión', precio: 10, categoria: 'Franelas de Compresión', icono: '🧥',
       imagen: 'assets/images/franelas-compresion/buzo-blanco.jpeg',
       colores: [
-        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/franelas-compresion/buzo-blanco.jpeg',agotado:true  },
-        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/franelas-compresion/buzo-gris.jpeg',agotado:true  },
-        { nombre: 'Gris Claro', hex: '#bdbdbd', imagen: 'assets/images/franelas-compresion/buzo-gris-claro.jpeg',agotado:true  },
-        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/franelas-compresion/buzo-vinotinto.jpeg',agotado:true  },
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/franelas-compresion/buzo-negro.jpeg',agotado:true  },
-        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/franelas-compresion/buzo-azul-marino.jpeg',agotado:true  },
+        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/franelas-compresion/buzo-blanco.jpeg', agotado: true },
+        { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/franelas-compresion/buzo-gris.jpeg' },
+        { nombre: 'Gris Claro', hex: '#bdbdbd', imagen: 'assets/images/franelas-compresion/buzo-gris-claro.jpeg' },
+        { nombre: 'Vinotinto', hex: '#880e4f', imagen: 'assets/images/franelas-compresion/buzo-vinotinto.jpeg', agotado: true },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/franelas-compresion/buzo-negro.jpeg' },
+        { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/franelas-compresion/buzo-azul-marino.jpeg', agotado: true },
       ],
     },
     {
@@ -298,7 +292,7 @@ export class FacturaService {
       imagen: 'assets/images/franelas-compresion/buzo-tipo-compresion-blanco.jpeg',
       colores: [
         { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/franelas-compresion/buzo-tipo-compresion-blanco.jpeg' },
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/franelas-compresion/buzo-tipo-compresion-negro.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/franelas-compresion/buzo-tipo-compresion-negro.jpeg', agotado: true },
       ],
     },
     {
