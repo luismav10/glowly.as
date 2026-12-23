@@ -241,7 +241,7 @@ export class FacturaService {
         { nombre: 'Azul', hex: '#0B5ED7', imagen: 'assets/images/blusas/blusa-cuadrado-azul.jpeg', agotado: true },
         { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/blusas/blusa-cuadrado-azul-marino.jpeg', agotado: true },
         { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/blusas/blusa-cuadrado-amarillo.jpeg', agotado: true },
-        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/blusas/blusa-cuadrado-morado.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/blusas/blusa-cuadrado-morado.jpeg', agotado: true },
         { nombre: 'Rojo', hex: '#bd1111', imagen: 'assets/images/blusas/blusa-cuadrado-rojo.jpeg' },
       ],
     },
