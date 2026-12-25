@@ -247,6 +247,13 @@ export class FacturaService {
       ],
     },
     {
+      id: 57, nombre: 'Enterizo Cruzado', precio: 21, categoria: 'Enterizos', icono: '👗',
+      imagen: 'assets/images/enterizos/enterizo-cruzado-negro.jpeg',
+      colores: [
+        { nombre: 'Negro', hex: '#1a1a1a', imagen: 'assets/images/enterizos/enterizo-cruzado-negro.jpeg' },
+      ],
+    },
+    {
       id: 5, nombre: 'Short Premium', precio: 12, categoria: 'Shorts', icono: '🩳',
       imagen: 'assets/images/shorts/short-premium-negro.jpeg',
       colores: [
@@ -430,6 +437,13 @@ export class FacturaService {
         { nombre: 'Mix', hex: '#8f8b8b', imagen: 'assets/images/lenceria/lenceria-mix.jpeg' },
       ],
       
+    },
+    {
+      id: 58, nombre: 'Bolso', precio: 19, categoria: 'Bolsos', icono: '👜',
+      imagen: 'assets/images/misc/bolso-rosado.jpeg',
+      colores: [
+        { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/misc/bolso-rosado.jpeg' },
+      ],
     },
   ];
 
