@@ -265,7 +265,7 @@ export class FacturaService {
         { nombre: 'Lila', hex: '#c8a2d8', imagen: 'assets/images/shorts/short-premium-lila.jpeg' },
         { nombre: 'Crema', hex: '#e6d3ba', imagen: 'assets/images/shorts/short-premium-crema.jpeg' },
         { nombre: 'Azul Marino', hex: '#183048', imagen: 'assets/images/shorts/short-premium-azul-marino.jpeg' },
-        { nombre: 'Rosado', hex: '#d8a8c0', imagen: 'assets/images/shorts/short-premium-rosado.jpeg' },
+        { nombre: 'Rosado', hex: '#d8a8c0', imagen: 'assets/images/shorts/short-premium-rosado.jpeg', agotado: true },
         { nombre: 'Gris', hex: '#9a9a9a', imagen: 'assets/images/shorts/short-premium-gris.jpeg' },
         { nombre: 'Verde Oliva', hex: '#7a7f5a', imagen: 'assets/images/shorts/short-premium-verde-oliva.jpeg' },
         { nombre: 'Verde Menta', hex: '#7ec8a8', imagen: 'assets/images/shorts/short-premium-verde-menta.jpeg' },
