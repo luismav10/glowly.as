@@ -189,7 +189,7 @@ export class FacturaService {
         { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-azul-electrico.jpeg', agotado: true },
         { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-morado.jpeg' },
         { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/sets/set-dupe-dfyne-redondo-rojo.jpeg' },
-        { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/sets/set-dupe-dfyne-celeste-redondo.jpeg' },
+        { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/sets/set-dupe-dfyne-celeste-redondo.jpeg', agotado: true },
         { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/sets/set-dupe-dfyne-amarillo-redondo.jpeg', agotado: true },
       ],
     },
@@ -393,7 +393,7 @@ export class FacturaService {
       imagen: 'assets/images/chaquetas/chaqueta-manga-corta-rosada.jpeg',
       colores: [
         { nombre: 'Rosada', hex: '#f48fb1', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-rosada.jpeg' },
-        { nombre: 'Negra', hex: '#1a1a1a', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-negra.jpeg' },
+        { nombre: 'Negra', hex: '#1a1a1a', imagen: 'assets/images/chaquetas/chaqueta-manga-corta-negra.jpeg', agotado: true },
       ],
     },
     {
