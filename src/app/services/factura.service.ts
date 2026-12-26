@@ -124,7 +124,7 @@ export class FacturaService {
       id: 38, nombre: 'Buzo Musera Sport', precio: 13, categoria: 'Buzos', icono: '🧥',
       imagen: 'assets/images/buzos/buzo-musera-sport-negro.jpeg',
       colores: [
-        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/buzos/buzo-musera-sport-negro.jpeg' },
+        { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/buzos/buzo-musera-sport-negro.jpeg', agotado: true },
         { nombre: 'Azul Marino', hex: '#1a237e', imagen: 'assets/images/buzos/buzo-musera-sport-azul-marino.jpeg' },
         { nombre: 'Celeste', hex: '#87ceeb', imagen: 'assets/images/buzos/buzo-musera-sport-celeste.jpeg', agotado: true },
         { nombre: 'Crema', hex: '#efe2c6', imagen: 'assets/images/buzos/buzo-musera-sport-crema.jpeg' ,agotado:true},
@@ -175,7 +175,7 @@ export class FacturaService {
         { nombre: 'Rosado', hex: '#f48fb1', imagen: 'assets/images/sets/set-dupe-dfyne-rosado.jpeg',agotado:true  },
         { nombre: 'Celeste', hex: '#7ba9ee', imagen: 'assets/images/sets/set-dupe-dfyne-celeste.jpeg' },
         { nombre: 'Azul Eléctrico', hex: '#0B5ED7', imagen: 'assets/images/sets/set-dupe-dfyne-azul-electrico.jpeg' },
-        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-dupe-dfyne-morado.jpeg' },
+        { nombre: 'Morado', hex: '#7b1fa2', imagen: 'assets/images/sets/set-dupe-dfyne-morado.jpeg', agotado: true },
         { nombre: 'Rojo', hex: '#d32f2f', imagen: 'assets/images/sets/set-dupe-dfyne-rojo.jpeg' },
         { nombre: 'Gris', hex: '#9e9e9e', imagen: 'assets/images/sets/set-dupe-dfyne-gris.jpeg',agotado:true  },
         { nombre: 'Amarillo', hex: '#ffee54', imagen: 'assets/images/sets/set-dupe-dfyne-amarillo.jpeg' },
