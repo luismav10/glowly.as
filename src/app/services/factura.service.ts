@@ -302,7 +302,7 @@ export class FacturaService {
       id: 56, nombre: 'Buzo Tipo Compresión', precio: 13, categoria: 'Franelas de Compresión', icono: '🧥',
       imagen: 'assets/images/franelas-compresion/buzo-tipo-compresion-blanco.jpeg',
       colores: [
-        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/franelas-compresion/buzo-tipo-compresion-blanco.jpeg' },
+        { nombre: 'Blanco', hex: '#f5f5f5', imagen: 'assets/images/franelas-compresion/buzo-tipo-compresion-blanco.jpeg', agotado: true },
         { nombre: 'Negro', hex: '#333333', imagen: 'assets/images/franelas-compresion/buzo-tipo-compresion-negro.jpeg', agotado: true },
       ],
     },
